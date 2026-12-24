@@ -1,16 +1,20 @@
 # albums
 
-- title: POMPEII // UTILITY
-  artist: Earl Sweatshirt & MIKE
+- title: Ca$ino
+  artist: Baby Keem
   rank: 1
-  artwork: https://yt3.googleusercontent.com/f3dNpQ2Z-v9ReVzgDj-Z513vtq_0fuz1bAWAjZN0_heCm6vjNZ_xd9nGwP0tNLjxwxZjRmOnwhldFl_kHw
-  bandcamp: https://mikelikesrap.bandcamp.com/album/pompeii-utility
-  apple: https://music.apple.com/us/album/pompeii-utility/1870867411
-  youtube: https://music.youtube.com/playlist?list=OLAK5uy_k7XNauIyTuLQKfL_5ssCCvXcEIgdc-6yo
-  spotify: https://open.spotify.com/album/3RoyVaZOzBSTfo6jm4dvSR
-  released: 2026-04-03
-  minutes: 64
+  artwork: https://yt3.googleusercontent.com/rhEjvpayhu7-YPf9R8g0NMA37ozCEA0hxO9usW5Q0kXSi4YdcgHUP6AZE2HqL2RwekTDv9-fWLOBelyw
+  bandcamp:
+  apple: https://music.apple.com/us/album/ca%24ino/1878399948
+  youtube: https://music.youtube.com/playlist?list=OLAK5uy_nhHeevomr9yx7tDd7bWG-2JjAG-_nvo3Y
+  spotify: https://open.spotify.com/album/21xGzx6HTydCnvfZTvLf6b
+  released: 2026-02-20
+  minutes: 37
   genre: Rap
+  tracks:
+    - Birds & the Bees
+    - Dramatic Girl
+    - Circus Circus Free$tyle
 
 - title: No Bad Memories
   artist: The Avalanches
@@ -23,82 +27,14 @@
   released: 2026-10-16
   minutes: 52
   genre: Electronic
-
-- title: Inferno
-  artist: Boards of Canada
-  rank: 3
-  artwork: https://yt3.googleusercontent.com/uEuCHa5Up0mYheGoiWPMlXdqiz5u4_nPGyEDpS8nMPJuY07Mto1mFxd2j5vDpNcLK6FdO9pF9Cqp5zjPog
-  bandcamp: https://boardsofcanada.bandcamp.com/album/inferno
-  apple: https://music.apple.com/us/album/inferno/1890015523
-  youtube: https://music.youtube.com/playlist?list=OLAK5uy_m8iy20Fvn6QbfSu6U4WJ4HuOIf9JzyQcE
-  spotify: https://open.spotify.com/album/0mu3EvWYfNwBfISSg0q03p
-  released: 2026-05-29
-  minutes: 70
-  genre: Electronic
-
-- title: Ca$ino
-  artist: Baby Keem
-  rank: 4
-  artwork: https://yt3.googleusercontent.com/rhEjvpayhu7-YPf9R8g0NMA37ozCEA0hxO9usW5Q0kXSi4YdcgHUP6AZE2HqL2RwekTDv9-fWLOBelyw
-  bandcamp:
-  apple: https://music.apple.com/us/album/ca%24ino/1878399948
-  youtube: https://music.youtube.com/playlist?list=OLAK5uy_nhHeevomr9yx7tDd7bWG-2JjAG-_nvo3Y
-  spotify: https://open.spotify.com/album/21xGzx6HTydCnvfZTvLf6b
-  released: 2026-02-20
-  minutes: 37
-  genre: Rap
-
-- title: ZIRP!
-  artist: DIIV
-  rank: 5
-  artwork: https://yt3.googleusercontent.com/ZQLNlrIwswfcV13iO5RbVIqHA8GQCFN53f8JASEbPNEotrXnhcHV0vyE-NaMgBn6Cx2SUArQ88k-omd38w
-  bandcamp: https://diiv.bandcamp.com/album/zirp
-  apple: https://music.apple.com/us/album/zirp/6790597250
-  youtube: https://music.youtube.com/playlist?list=OLAK5uy_n7yU5LXRgRZ7WjFeZeEqDFpe-29RSnx-4
-  spotify: https://open.spotify.com/album/3HaXEC1Zfo0zM6OCqdpofT
-  released: 2026-10-30
-  minutes: 41
-  genre: Rock
-
-- title: Snakes & Ladders
-  artist: Armand Hammer
-  rank: 6
-  artwork: https://yt3.googleusercontent.com/wDLAy6YTkIYnEXKzkAMJbxs6KKqhbkaGjTdj7eCjZ9Vl2OcgvX5aaYPhPC05miMaBFNNFTzo6xt11k7P
-  bandcamp: https://armandhammer.bandcamp.com/album/snakes-ladders
-  apple: https://music.apple.com/us/album/snakes-ladders/6826321007
-  youtube: https://music.youtube.com/playlist?list=OLAK5uy_k4WmroJ1USHICNWdgt_NQQ2FfmcdFMKaE
-  spotify: https://open.spotify.com/album/7mM5Tj5zFnL8ZSHbADTyjJ
-  released: 2026-11-11
-  minutes: 43
-  genre: Rap
-
-- title: Hotel Usona
-  artist: Protomartyr
-  rank: 7
-  artwork: https://yt3.googleusercontent.com/0yXmceE5n_i4CbEJn2DXK28IEB0qzV_bWh7Rrq0ZiB2U06X4rUlLh9YkNWmQgIrxFQIZla1DAW4NEBZT
-  bandcamp: https://protomartyr.bandcamp.com/album/hotel-usona
-  apple: https://music.apple.com/us/album/hotel-usona/6783429344
-  youtube: https://music.youtube.com/playlist?list=OLAK5uy_muldq01GdCHZ0wCslD8Nbm3IWv4riLSG0
-  spotify: https://open.spotify.com/album/1VFSC60Y9e1DxIvSvZdane
-  released: 2026-09-25
-  minutes: 45
-  genre: Rock
-
-- title: For Love of Grace & the Hereafter
-  artist: Iceage
-  rank: 8
-  artwork: https://yt3.googleusercontent.com/Ndkr313ARPhtaWVPDrf_KbHRnhatUK5WsER15Hz3XvfTNgjI0ALNyxFUJxh-pE4KJn1MZ2ZGZ1LZjPbN
-  bandcamp: https://iceage.bandcamp.com/album/for-love-of-grace-the-hereafter
-  apple: https://music.apple.com/us/album/for-love-of-grace-the-hereafter/1880484160
-  youtube: https://music.youtube.com/playlist?list=OLAK5uy_nHAuoOPJTLEULwYg_DQ12FOBPWv_jj5mM
-  spotify: https://open.spotify.com/album/1oU9h86D6qcuHNDoGvzpwV
-  released: 2026-05-29
-  minutes: 41
-  genre: Rock
+  tracks:
+    - Can't Get Over Losing You
+    - Far Away
+    - Blue Shadows
 
 - title: Don't Be Dumb
   artist: A$AP Rocky
-  rank: 9
+  rank: 3
   artwork: https://yt3.googleusercontent.com/r4fz9FL8PXS4NThkEaUJys49rId_yBunCWebT_NulDMulzlbJLNBROItxDL983BZJPJ_itWZy8geyZX4
   bandcamp:
   apple: https://music.apple.com/us/album/dont-be-dumb/1862934946
@@ -107,58 +43,29 @@
   released: 2026-01-16
   minutes: 60
   genre: Rap
+  tracks:
+    - PLAYA
+    - STAY HERE 4 LIFE
+    - SWAT TEAM
 
-- title: Exit 2B
-  artist: B0YG1RL & NOVAGANG
-  rank: 10
-  artwork: https://yt3.googleusercontent.com/qnZJPoUnsOPFc-_O1I5Yioce0eq94Bp1Ba3WdqCaqjBmH2VRfHzFh6Q1EcWV33qN626FlEHuJ_VSOStx
-  bandcamp: https://surfgangrecords.bandcamp.com/album/exit-2b
-  apple: https://music.apple.com/us/album/exit-2b/6769526101
-  youtube: https://music.youtube.com/playlist?list=OLAK5uy_m8jI7flLTAqGIeiYILvvpCySZnbCCkBkY
-  spotify: https://open.spotify.com/album/5YA5ttWYM1MtDnfkB6dLJF
-  released: 2026-05-18
-  minutes: 24
-  genre: Electronic
-
-- title: IT'S BEEN AWFUL
-  artist: Isaiah Rashad
-  rank: 11
-  artwork: https://yt3.googleusercontent.com/pvHqhwS2tX27vwxUZ0eS28UswlDpeXK8i3gjcuyr1D9GdDD9_g1gn3hywDvoPmMsEM91RDSOQvx0gdbVtw
-  bandcamp:
-  apple: https://music.apple.com/us/album/its-been-awful/1892543099
-  youtube: https://music.youtube.com/playlist?list=OLAK5uy_nPGyGHnhkTQNBtrxmVJIrN-j93JCjkNCw
-  spotify: https://open.spotify.com/album/2ZDgH9uDdjRFNdjEyQCZtH
-  released: 2026-05-01
-  minutes: 54
+- title: POMPEII // UTILITY
+  artist: Earl Sweatshirt & MIKE
+  rank: 4
+  artwork: https://yt3.googleusercontent.com/f3dNpQ2Z-v9ReVzgDj-Z513vtq_0fuz1bAWAjZN0_heCm6vjNZ_xd9nGwP0tNLjxwxZjRmOnwhldFl_kHw
+  bandcamp: https://mikelikesrap.bandcamp.com/album/pompeii-utility
+  apple: https://music.apple.com/us/album/pompeii-utility/1870867411
+  youtube: https://music.youtube.com/playlist?list=OLAK5uy_k7XNauIyTuLQKfL_5ssCCvXcEIgdc-6yo
+  spotify: https://open.spotify.com/album/3RoyVaZOzBSTfo6jm4dvSR
+  released: 2026-04-03
+  minutes: 64
   genre: Rap
-
-- title: Desert So Green
-  artist: Winged Wheel
-  rank: 12
-  artwork: https://yt3.googleusercontent.com/KiiEgWWciKgKpcs_dsTo1QxOfUllOVuzXfqZMgRxqaD4AiHSYGdHYwGMdqV8YOs92J8Qc3GmV8uBlsM
-  bandcamp: https://wingedwheel.bandcamp.com/album/desert-so-green
-  apple: https://music.apple.com/us/album/desert-so-green/1865538854
-  youtube: https://music.youtube.com/playlist?list=OLAK5uy_kq60ZtzeNaym9VzTFoMxt_B9KEHmdYogc
-  spotify: https://open.spotify.com/album/4OvZQgDdhbd7oQ8gkoOmir
-  released: 2026-01-09
-  minutes: 42
-  genre: Rock
-
-- title: Autopilot
-  artist: alexsucks
-  rank: 13
-  artwork: https://yt3.googleusercontent.com/qbKUzDZF-w6-BwhbfBD4ULn50cy5IkCH5NdfWk9rXDXnoUYlAvksUCqO9jUMJSBbqkaNa4z2WCf6E4a6mA
-  bandcamp:
-  apple: https://music.apple.com/us/album/autopilot/1863072393
-  youtube: https://music.youtube.com/playlist?list=OLAK5uy_lj-mIMllf2ib0QazMFimO37l0lRq3Mk0Q
-  spotify: https://open.spotify.com/album/7H4loBq4liC2GxGHgKWKaE
-  released: 2026-02-20
-  minutes: 25
-  genre: Rock
+  tracks:
+    - Minty
+    - Chali 2na
 
 - title: Oh yeah?
   artist: Steve Lacy
-  rank: 14
+  rank: 5
   artwork: https://yt3.googleusercontent.com/Uj5cYGSdnLCHlw6leWNwDQ6VcjgrNTAfZ-9LAceGci14yOMTwEPlSpMaxyLLCPUVerftYRSlSmuT5t5C
   bandcamp:
   apple: https://music.apple.com/us/album/oh-yeah/6773775032
@@ -167,10 +74,124 @@
   released: 2026-07-17
   minutes: 40
   genre: Rock
+  tracks:
+    - the feeling
+    - nice shoes / in your world
+    - oh yeah?
+
+- title: For Love of Grace & the Hereafter
+  artist: Iceage
+  rank: 6
+  artwork: https://yt3.googleusercontent.com/Ndkr313ARPhtaWVPDrf_KbHRnhatUK5WsER15Hz3XvfTNgjI0ALNyxFUJxh-pE4KJn1MZ2ZGZ1LZjPbN
+  bandcamp: https://iceage.bandcamp.com/album/for-love-of-grace-the-hereafter
+  apple: https://music.apple.com/us/album/for-love-of-grace-the-hereafter/1880484160
+  youtube: https://music.youtube.com/playlist?list=OLAK5uy_nHAuoOPJTLEULwYg_DQ12FOBPWv_jj5mM
+  spotify: https://open.spotify.com/album/1oU9h86D6qcuHNDoGvzpwV
+  released: 2026-05-29
+  minutes: 41
+  genre: Rock
+  tracks:
+    - Star
+    - No Fear
+    - The Weak
+
+- title: IT'S BEEN AWFUL
+  artist: Isaiah Rashad
+  rank: 7
+  artwork: https://yt3.googleusercontent.com/pvHqhwS2tX27vwxUZ0eS28UswlDpeXK8i3gjcuyr1D9GdDD9_g1gn3hywDvoPmMsEM91RDSOQvx0gdbVtw
+  bandcamp:
+  apple: https://music.apple.com/us/album/its-been-awful/1892543099
+  youtube: https://music.youtube.com/playlist?list=OLAK5uy_nPGyGHnhkTQNBtrxmVJIrN-j93JCjkNCw
+  spotify: https://open.spotify.com/album/2ZDgH9uDdjRFNdjEyQCZtH
+  released: 2026-05-01
+  minutes: 54
+  genre: Rap
+  tracks:
+    - BOY IN RED
+    - AIN'T GIVIN' UP
+    - M.O.M.
+
+- title: The Great Divide
+  artist: Noah Kahan
+  rank: 8
+  artwork: https://yt3.googleusercontent.com/-FBlLmA_F3jfnC--AubFrjT6BRX2Zbe1y1L-CpBXvsko-Isx7EpzkImKnBvWRNwR41DFhlF7QfXa33Tg
+  bandcamp:
+  apple: https://music.apple.com/us/album/the-great-divide/1872239868
+  youtube: https://music.youtube.com/playlist?list=OLAK5uy_l8XDEeITi54DY4z5KdGQjgWMHwM16m_8U
+  spotify: https://open.spotify.com/album/2fnkyn9EybagIoFJ7a13oz
+  released: 2026-04-24
+  minutes: 77
+  genre: Rock
+  tracks:
+    - Doors
+    - American Cars
+    - The Great Divide
+
+- title: ZIRP!
+  artist: DIIV
+  rank: 9
+  artwork: https://yt3.googleusercontent.com/ZQLNlrIwswfcV13iO5RbVIqHA8GQCFN53f8JASEbPNEotrXnhcHV0vyE-NaMgBn6Cx2SUArQ88k-omd38w
+  bandcamp: https://diiv.bandcamp.com/album/zirp
+  apple: https://music.apple.com/us/album/zirp/6790597250
+  youtube: https://music.youtube.com/playlist?list=OLAK5uy_n7yU5LXRgRZ7WjFeZeEqDFpe-29RSnx-4
+  spotify: https://open.spotify.com/album/3HaXEC1Zfo0zM6OCqdpofT
+  released: 2026-10-30
+  minutes: 41
+  genre: Rock
+  tracks:
+    - The Fountain
+    - Dare Me
+    - Trillions
+
+- title: Autopilot
+  artist: alexsucks
+  rank: 10
+  artwork: https://yt3.googleusercontent.com/qbKUzDZF-w6-BwhbfBD4ULn50cy5IkCH5NdfWk9rXDXnoUYlAvksUCqO9jUMJSBbqkaNa4z2WCf6E4a6mA
+  bandcamp:
+  apple: https://music.apple.com/us/album/autopilot/1863072393
+  youtube: https://music.youtube.com/playlist?list=OLAK5uy_lj-mIMllf2ib0QazMFimO37l0lRq3Mk0Q
+  spotify: https://open.spotify.com/album/7H4loBq4liC2GxGHgKWKaE
+  released: 2026-02-20
+  minutes: 25
+  genre: Rock
+  tracks:
+    - Autopilot
+    - The Headache
+    - Fish Don't Fly
+
+- title: Inferno
+  artist: Boards of Canada
+  rank: 11
+  artwork: https://yt3.googleusercontent.com/uEuCHa5Up0mYheGoiWPMlXdqiz5u4_nPGyEDpS8nMPJuY07Mto1mFxd2j5vDpNcLK6FdO9pF9Cqp5zjPog
+  bandcamp: https://boardsofcanada.bandcamp.com/album/inferno
+  apple: https://music.apple.com/us/album/inferno/1890015523
+  youtube: https://music.youtube.com/playlist?list=OLAK5uy_m8iy20Fvn6QbfSu6U4WJ4HuOIf9JzyQcE
+  spotify: https://open.spotify.com/album/0mu3EvWYfNwBfISSg0q03p
+  released: 2026-05-29
+  minutes: 70
+  genre: Electronic
+  tracks:
+    - Naraka
+    - You Retreat In Time And Space
+
+- title: Snakes & Ladders
+  artist: Armand Hammer
+  rank: 12
+  artwork: https://yt3.googleusercontent.com/wDLAy6YTkIYnEXKzkAMJbxs6KKqhbkaGjTdj7eCjZ9Vl2OcgvX5aaYPhPC05miMaBFNNFTzo6xt11k7P
+  bandcamp: https://armandhammer.bandcamp.com/album/snakes-ladders
+  apple: https://music.apple.com/us/album/snakes-ladders/6826321007
+  youtube: https://music.youtube.com/playlist?list=OLAK5uy_k4WmroJ1USHICNWdgt_NQQ2FfmcdFMKaE
+  spotify: https://open.spotify.com/album/7mM5Tj5zFnL8ZSHbADTyjJ
+  released: 2026-11-11
+  minutes: 43
+  genre: Rap
+  tracks:
+    - Deadbolts
+    - Assembly Lines
 
 - title: Xavier
   artist: xaviersobased
-  rank: 15
+  rank: 13
   artwork: https://yt3.googleusercontent.com/KDhjyJ7YA6saeA2pMoXSdS4MDhBnUW4NCijasQgareoUbKZXmYvMWd-UFLqzUiutmZPtYGqKXfP0ByUUUQ
   bandcamp:
   apple: https://music.apple.com/us/album/xavier/1873440162
@@ -179,3 +200,7 @@
   released: 2026-01-30
   minutes: 51
   genre: Rap
+  tracks:
+    - Wrk Wrk
+    - Party At My Place
+    - Big Ben

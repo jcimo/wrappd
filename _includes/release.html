@@ -23,8 +23,18 @@
         <p class="release-artist">{{ include.item.artist }}</p>
         <p class="release-meta">
             {{ include.item.released }}<br>
-            {{ include.item.minutes }} min{% if genre_text != "" %}<br>{{ genre_text }}{% endif %}
+            {{ include.item.minutes }} min{% if genre_text != "" %} &middot; {{ genre_text }}{% endif %}
         </p>
+        {% if include.item.tracks and include.item.tracks.size > 0 %}
+        <ul class="release-tracks" aria-label="Top tracks">
+            {% for track in include.item.tracks limit: 3 %}
+            {% assign track_name = track | strip %}
+            {% if track_name != "" %}
+            <li><i class="fa-regular fa-star release-track-star" aria-hidden="true"></i><span>{{ track_name }}</span></li>
+            {% endif %}
+            {% endfor %}
+        </ul>
+        {% endif %}
         <div class="release-links">
             {% if bandcamp_url != "" %}
             <a href="{{ bandcamp_url }}" target="_blank" rel="noopener noreferrer" class="release-icon-link" aria-label="Bandcamp" title="Bandcamp"><i class="fa-brands fa-bandcamp" aria-hidden="true"></i></a>
