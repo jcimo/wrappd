@@ -16,7 +16,7 @@ permalink: /2025/
 
     <section aria-label="2025 Albums">
         {% for album in site.data["2025"] %}
-        {% include release.html item=album %}
+        {% include release.html item=album prefix="album" %}
         {% endfor %}
     </section>
 </main>

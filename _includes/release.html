@@ -4,15 +4,18 @@
 {% assign youtube_url = include.item.youtube | strip %}
 {% assign apple_url = include.item.apple | strip %}
 {% assign spotify_url = include.item.spotify | strip %}
-<article class="release-card">
+{% assign anchor_id = include.prefix | default: "album" | append: "-" | append: include.item.rank %}
+<article class="release-card" id="{{ anchor_id }}">
     <div class="release-header">
-        <div class="release-rank"># <strong>{{ include.item.rank }}</strong></div>
+        <div class="release-rank">
+            <a href="#{{ anchor_id }}" class="release-rank-link" data-copy-anchor aria-label="Copy link to #{{ include.item.rank }} {{ include.item.title | escape }}" title="Copy link"># <strong>{{ include.item.rank }}</strong><i class="fa-solid fa-link rank-link-icon" aria-hidden="true"></i></a>
+        </div>
         <h2 class="release-title">{{ include.item.title }}</h2>
     </div>
 
     {% if artwork_url != "" %}
     <div class="release-cover-wrap">
-        <img src="{{ artwork_url }}" class="release-cover" alt="{{ include.item.title | escape }} by {{ include.item.artist | escape }}" loading="lazy" referrerpolicy="no-referrer">
+        <img src="{{ artwork_url }}" class="release-cover" width="600" height="600" alt="{{ include.item.title | escape }} by {{ include.item.artist | escape }}" loading="lazy" referrerpolicy="no-referrer">
     </div>
     {% endif %}
 

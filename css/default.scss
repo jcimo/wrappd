@@ -358,12 +358,6 @@ body {
     }
 }
 
-@media (prefers-reduced-motion: reduce) {
-    .orb {
-        animation: none;
-    }
-}
-
 main,
 footer {
     position: relative;
@@ -532,6 +526,7 @@ h1 {
         "details";
     gap: 0.75rem;
     margin-bottom: 3rem;
+    scroll-margin-top: 1.5rem;
 }
 
 .release-header {
@@ -554,6 +549,39 @@ h1 {
     margin-bottom: 0.35rem;
 }
 
+.release-rank-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+
+    &:hover .rank-link-icon,
+    &:focus-visible .rank-link-icon {
+        opacity: 0.95;
+    }
+
+    &.is-copied .rank-link-icon {
+        opacity: 1;
+        animation: rankLinkShake 0.38s ease;
+    }
+}
+
+.rank-link-icon {
+    font-size: 1.85rem;
+    margin-left: 0.5rem;
+    color: #fff;
+    opacity: 0;
+    transition: opacity 0.16s ease;
+}
+
+@keyframes rankLinkShake {
+    0%   { transform: translateX(0) rotate(0deg); }
+    20%  { transform: translateX(-4px) rotate(-10deg); }
+    40%  { transform: translateX(4px) rotate(10deg); }
+    60%  { transform: translateX(-3px) rotate(-6deg); }
+    80%  { transform: translateX(3px) rotate(6deg); }
+    100% { transform: translateX(0) rotate(0deg); }
+}
+
 .release-title {
     @extend .chakra-petch-bold;
     font-size: 1.75rem;
@@ -565,6 +593,7 @@ h1 {
 .release-cover {
     display: block;
     width: 100%;
+    height: auto;
     aspect-ratio: 1 / 1;
     object-fit: cover;
     border-radius: 0;
@@ -686,5 +715,12 @@ h1 {
     &:focus-visible {
         background-color: #000;
         color: #e5e5e5;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .orb,
+    .release-rank-link.is-copied .rank-link-icon {
+        animation: none;
     }
 }

@@ -18,7 +18,7 @@ layout: default
 
     <section id="albums" aria-label="Albums">
         {% for album in site.data["2026"] %}
-        {% include release.html item=album %}
+        {% include release.html item=album prefix="album" %}
         {% endfor %}
     </section>
 
@@ -26,7 +26,7 @@ layout: default
 
     <section id="eps" aria-label="EPs">
         {% for ep in site.data["2026_EP"] %}
-        {% include release.html item=ep %}
+        {% include release.html item=ep prefix="ep" %}
         {% endfor %}
     </section>
 </main>
