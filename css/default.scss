@@ -47,6 +47,18 @@ body {
     overflow: hidden;
     pointer-events: none;
     background-color: #c4c4c4;
+
+    &::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        z-index: 1;
+        pointer-events: none;
+        opacity: 0.13;
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.72' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3CfeComponentTransfer%3E%3CfeFuncR type='linear' slope='2.8' intercept='-0.9'/%3E%3CfeFuncG type='linear' slope='2.8' intercept='-0.9'/%3E%3CfeFuncB type='linear' slope='2.8' intercept='-0.9'/%3E%3C/feComponentTransfer%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E");
+        background-repeat: repeat;
+        background-size: 180px 180px;
+    }
 }
 
 .orb {
@@ -55,12 +67,23 @@ body {
     will-change: transform;
 }
 
+@mixin orb-grad($v, $a) {
+    background: radial-gradient(
+        circle,
+        rgba($v, $v, $v, $a) 0%,
+        rgba($v, $v, $v, $a * 0.85) 18%,
+        rgba($v, $v, $v, $a * 0.5) 36%,
+        rgba($v, $v, $v, $a * 0.15) 54%,
+        rgba($v, $v, $v, 0) 72%
+    );
+}
+
 .orb-1 {
     width: clamp(300px, 42vmax, 660px);
     height: clamp(300px, 42vmax, 660px);
     top: -10vmax;
     left: -8vmax;
-    background: radial-gradient(circle, rgba(242, 242, 242, 0.95) 0%, rgba(242, 242, 242, 0.72) 42%, rgba(242, 242, 242, 0) 72%);
+    @include orb-grad(242, 0.95);
     animation: orbFloat1 17s ease-in-out -3s infinite;
 }
 
@@ -69,7 +92,7 @@ body {
     height: clamp(340px, 48vmax, 740px);
     top: -12vmax;
     right: -10vmax;
-    background: radial-gradient(circle, rgba(86, 86, 86, 0.88) 0%, rgba(86, 86, 86, 0.62) 42%, rgba(86, 86, 86, 0) 72%);
+    @include orb-grad(86, 0.88);
     animation: orbFloat2 23s ease-in-out -9s infinite;
 }
 
@@ -78,7 +101,7 @@ body {
     height: clamp(280px, 38vmax, 600px);
     top: 20%;
     left: 24%;
-    background: radial-gradient(circle, rgba(162, 162, 162, 0.88) 0%, rgba(162, 162, 162, 0.6) 40%, rgba(162, 162, 162, 0) 72%);
+    @include orb-grad(162, 0.88);
     animation: orbFloat3 19s ease-in-out -14s infinite;
 }
 
@@ -87,7 +110,7 @@ body {
     height: clamp(320px, 46vmax, 700px);
     top: 28%;
     right: 2%;
-    background: radial-gradient(circle, rgba(226, 226, 226, 0.92) 0%, rgba(226, 226, 226, 0.68) 42%, rgba(226, 226, 226, 0) 72%);
+    @include orb-grad(226, 0.92);
     animation: orbFloat4 29s ease-in-out -6s infinite;
 }
 
@@ -96,7 +119,7 @@ body {
     height: clamp(360px, 52vmax, 780px);
     top: 42%;
     left: -12vmax;
-    background: radial-gradient(circle, rgba(74, 74, 74, 0.84) 0%, rgba(74, 74, 74, 0.56) 40%, rgba(74, 74, 74, 0) 72%);
+    @include orb-grad(74, 0.84);
     animation: orbFloat5 26s ease-in-out -17s infinite;
 }
 
@@ -105,7 +128,7 @@ body {
     height: clamp(290px, 40vmax, 620px);
     top: 54%;
     left: 38%;
-    background: radial-gradient(circle, rgba(208, 208, 208, 0.92) 0%, rgba(208, 208, 208, 0.66) 42%, rgba(208, 208, 208, 0) 72%);
+    @include orb-grad(208, 0.92);
     animation: orbFloat6 15s ease-in-out -8s infinite;
 }
 
@@ -114,7 +137,7 @@ body {
     height: clamp(340px, 48vmax, 740px);
     bottom: -14vmax;
     right: -8vmax;
-    background: radial-gradient(circle, rgba(108, 108, 108, 0.86) 0%, rgba(108, 108, 108, 0.6) 40%, rgba(108, 108, 108, 0) 72%);
+    @include orb-grad(108, 0.86);
     animation: orbFloat7 31s ease-in-out -21s infinite;
 }
 
@@ -123,7 +146,7 @@ body {
     height: clamp(320px, 44vmax, 680px);
     bottom: -10vmax;
     left: 10%;
-    background: radial-gradient(circle, rgba(236, 236, 236, 0.94) 0%, rgba(236, 236, 236, 0.68) 42%, rgba(236, 236, 236, 0) 72%);
+    @include orb-grad(236, 0.94);
     animation: orbFloat8 21s ease-in-out -5s infinite;
 }
 
@@ -132,7 +155,7 @@ body {
     height: clamp(260px, 36vmax, 560px);
     top: 8%;
     left: 54%;
-    background: radial-gradient(circle, rgba(132, 132, 132, 0.84) 0%, rgba(132, 132, 132, 0.56) 40%, rgba(132, 132, 132, 0) 72%);
+    @include orb-grad(132, 0.84);
     animation: orbFloat9 24s ease-in-out -12s infinite;
 }
 
@@ -141,7 +164,7 @@ body {
     height: clamp(300px, 42vmax, 640px);
     top: 64%;
     right: 24%;
-    background: radial-gradient(circle, rgba(182, 182, 182, 0.88) 0%, rgba(182, 182, 182, 0.6) 40%, rgba(182, 182, 182, 0) 72%);
+    @include orb-grad(182, 0.88);
     animation: orbFloat10 27s ease-in-out -16s infinite;
 }
 
@@ -150,7 +173,7 @@ body {
     height: clamp(320px, 44vmax, 700px);
     top: 14%;
     left: -10vw;
-    background: radial-gradient(circle, rgba(96, 96, 96, 0.86) 0%, rgba(96, 96, 96, 0.58) 40%, rgba(96, 96, 96, 0) 72%);
+    @include orb-grad(96, 0.86);
     animation: orbFloat11 20s ease-in-out -7s infinite;
 }
 
@@ -159,7 +182,7 @@ body {
     height: clamp(300px, 42vmax, 660px);
     top: 66%;
     left: -8vw;
-    background: radial-gradient(circle, rgba(238, 238, 238, 0.94) 0%, rgba(238, 238, 238, 0.68) 42%, rgba(238, 238, 238, 0) 72%);
+    @include orb-grad(238, 0.94);
     animation: orbFloat12 25s ease-in-out -15s infinite;
 }
 
@@ -168,7 +191,7 @@ body {
     height: clamp(340px, 46vmax, 720px);
     top: 12%;
     right: -10vw;
-    background: radial-gradient(circle, rgba(232, 232, 232, 0.94) 0%, rgba(232, 232, 232, 0.68) 42%, rgba(232, 232, 232, 0) 72%);
+    @include orb-grad(232, 0.94);
     animation: orbFloat13 22s ease-in-out -4s infinite;
 }
 
@@ -177,7 +200,7 @@ body {
     height: clamp(320px, 44vmax, 680px);
     top: 52%;
     right: -10vw;
-    background: radial-gradient(circle, rgba(80, 80, 80, 0.86) 0%, rgba(80, 80, 80, 0.58) 40%, rgba(80, 80, 80, 0) 72%);
+    @include orb-grad(80, 0.86);
     animation: orbFloat14 28s ease-in-out -19s infinite;
 }
 
@@ -186,7 +209,7 @@ body {
     height: clamp(280px, 38vmax, 600px);
     top: 34%;
     left: 6vw;
-    background: radial-gradient(circle, rgba(214, 214, 214, 0.9) 0%, rgba(214, 214, 214, 0.64) 40%, rgba(214, 214, 214, 0) 72%);
+    @include orb-grad(214, 0.9);
     animation: orbFloat15 18s ease-in-out -10s infinite;
 }
 
@@ -195,7 +218,7 @@ body {
     height: clamp(280px, 38vmax, 600px);
     top: 36%;
     right: 6vw;
-    background: radial-gradient(circle, rgba(146, 146, 146, 0.86) 0%, rgba(146, 146, 146, 0.58) 40%, rgba(146, 146, 146, 0) 72%);
+    @include orb-grad(146, 0.86);
     animation: orbFloat16 30s ease-in-out -13s infinite;
 }
 
