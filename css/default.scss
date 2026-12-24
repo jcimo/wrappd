@@ -434,21 +434,6 @@ h1 {
     font-size: 1.75rem;
 }
 
-.archive-link {
-    @extend .doto-regular;
-    display: inline-block;
-    font-size: 1.4rem;
-    line-height: 1.1;
-    padding: 0;
-    border: 0;
-    transition: opacity 0.15s ease;
-
-    &:hover,
-    &:focus-visible {
-        opacity: 0.6;
-    }
-}
-
 .footer-row {
     display: flex;
     align-items: flex-start;
@@ -457,22 +442,9 @@ h1 {
     margin-top: 1rem;
 }
 
-.footer-archive-links {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 0.75rem;
-
-    .archive-link {
-        font-size: 1.5rem;
-    }
-}
-
 .footer-github {
     display: inline-flex;
     align-items: flex-start;
-    justify-content: flex-end;
-    margin-left: auto;
     font-size: 2rem;
     line-height: 1;
     color: #000;
@@ -487,13 +459,6 @@ h1 {
 .archive-header {
     padding-top: 1rem;
     margin-bottom: 1.75rem;
-}
-
-.archive-title-row {
-    display: flex;
-    align-items: baseline;
-    justify-content: space-between;
-    gap: 1rem;
 }
 
 .archive-header hr {
