@@ -566,22 +566,27 @@ h1 {
     flex-direction: row;
     flex-wrap: wrap;
     align-items: center;
-    gap: 0.75rem;
+    gap: 0.65rem;
 }
 
 .release-icon-link {
     display: inline-flex;
     align-items: center;
-    justify-content: flex-start;
-    min-width: 44px;
-    min-height: 44px;
-    font-size: 2rem;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    background-color: transparent;
+    border: 1px solid #000;
+    border-radius: 0;
+    font-size: 1.35rem;
+    line-height: 1;
     color: #000;
-    transition: opacity 0.15s ease;
+    transition: background-color 0.15s ease, color 0.15s ease;
 
     &:hover,
     &:focus-visible {
-        opacity: 0.65;
+        background-color: #000;
+        color: #e5e5e5;
     }
 }
 
@@ -615,13 +620,12 @@ h1 {
         margin-top: auto;
         flex-direction: column;
         align-items: flex-start;
-        gap: 0.35rem;
+        gap: 0.45rem;
     }
 
     .release-icon-link {
-        min-height: 36px;
-        align-items: center;
-        font-size: 1.75rem;
-        line-height: 1;
+        width: 40px;
+        height: 40px;
+        font-size: 1.25rem;
     }
 }
