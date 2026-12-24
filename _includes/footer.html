@@ -1,7 +1,14 @@
 <footer>
-    <div class="container-sm">
+    <div class="wrappd-container wrappd-footer">
         <hr>
-        <a href="https://github.com/jcimo/wrappd" target="_blank" class="icon"><i class="fa-brands fa-github-alt"></i></a>
+        <div class="footer-row">
+            {% if page.url == "/" or page.url == "/index.html" %}
+            <nav class="footer-archive-links" aria-label="Previous years">
+                <a href="{{ '/2025/' | relative_url }}" class="archive-link">/2025/</a>
+                <a href="{{ '/2024/' | relative_url }}" class="archive-link">/2024/</a>
+            </nav>
+            {% endif %}
+            <a href="https://github.com/jcimo" target="_blank" rel="noopener noreferrer" class="footer-github" aria-label="GitHub profile" title="GitHub"><i class="fa-brands fa-github-alt" aria-hidden="true"></i></a>
+        </div>
     </div>
-    <br>
 </footer>
