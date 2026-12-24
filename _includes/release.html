@@ -1,0 +1,36 @@
+<div class="row">
+    <div class="col-sm-6 col-md-6">
+        {% assign artwork_url = include.item.artwork | strip %}
+        {% if artwork_url != "" %}
+        <img src="{{ artwork_url }}" class="img-fluid rounded" alt="{{ include.item.title | escape }} by {{ include.item.artist | escape }}" loading="lazy" referrerpolicy="no-referrer">
+        {% endif %}
+    </div>
+
+    <div class="col-sm-6 col-md-6">
+        <h2># <strong>{{ include.item.rank }}</strong></h2>
+        <h3>{{ include.item.title }}</h3>
+        <h4>{{ include.item.artist }}</h4>
+        {% assign genre_text = include.item.genre | strip %}
+        <p>
+            {{ include.item.released }}<br>
+            {{ include.item.minutes }} min{% if genre_text != "" %}<br>{{ genre_text }}{% endif %}
+        </p>
+        {% assign bandcamp_url = include.item.bandcamp | strip %}
+        {% assign spotify_url = include.item.spotify | strip %}
+        {% assign youtube_url = include.item.youtube | strip %}
+        {% assign apple_url = include.item.apple | strip %}
+        {% if bandcamp_url != "" %}
+        <a href="{{ bandcamp_url }}" target="_blank" rel="noopener noreferrer" class="icon" aria-label="Bandcamp" title="Bandcamp"><i class="fa-brands fa-bandcamp"></i></a>
+        {% endif %}
+        {% if spotify_url != "" %}
+        <a href="{{ spotify_url }}" target="_blank" rel="noopener noreferrer" class="icon" aria-label="Spotify" title="Spotify"><i class="fa-brands fa-spotify"></i></a>
+        {% endif %}
+        {% if youtube_url != "" %}
+        <a href="{{ youtube_url }}" target="_blank" rel="noopener noreferrer" class="icon" aria-label="YouTube Music" title="YouTube Music"><i class="fa-brands fa-youtube"></i></a>
+        {% endif %}
+        {% if apple_url != "" %}
+        <a href="{{ apple_url }}" target="_blank" rel="noopener noreferrer" class="icon" aria-label="Apple Music" title="Apple Music"><i class="fa-brands fa-itunes-note"></i></a>
+        {% endif %}
+    </div>
+</div>
+<br>
