@@ -48,20 +48,21 @@
     - STAY HERE 4 LIFE
     - SWAT TEAM
 
-- title: POMPEII // UTILITY
-  artist: Earl Sweatshirt & MIKE
+- title: hang in there, it gets worse
+  artist: MIKE
   rank: 4
-  artwork: https://yt3.googleusercontent.com/f3dNpQ2Z-v9ReVzgDj-Z513vtq_0fuz1bAWAjZN0_heCm6vjNZ_xd9nGwP0tNLjxwxZjRmOnwhldFl_kHw
-  bandcamp: https://mikelikesrap.bandcamp.com/album/pompeii-utility
-  apple: https://music.apple.com/us/album/pompeii-utility/1870867411
-  youtube: https://music.youtube.com/playlist?list=OLAK5uy_k7XNauIyTuLQKfL_5ssCCvXcEIgdc-6yo
-  spotify: https://open.spotify.com/album/3RoyVaZOzBSTfo6jm4dvSR
-  released: 2026-04-03
-  minutes: 64
+  artwork: https://yt3.googleusercontent.com/Yz2ndwL2dLpt3o934f2qE2ki4Fqin9QQGoWUrDdZcqPV8gaw91ZZETMoETEhoEDHSc9YvowaMKhbUDo
+  bandcamp: https://mikelikesrap.bandcamp.com/album/hang-in-there-it-gets-worse
+  apple: https://music.apple.com/us/album/hang-in-there-it-gets-worse/6836806428
+  youtube: https://music.youtube.com/playlist?list=OLAK5uy_kUDsitHeOrmVES_P19U06BUBV13Sy8GF8
+  spotify: https://open.spotify.com/album/4JIJGl7mnXQqLxf2KaZIcU
+  released: 2026-12-21
+  minutes: 53
   genre: Rap
   tracks:
-    - Minty
-    - Chali 2na
+    - Too Much
+    - Hang in There
+    - Hard 2 Sleep
 
 - title: Oh yeah?
   artist: Steve Lacy
@@ -73,7 +74,7 @@
   spotify: https://open.spotify.com/album/289GZwycrFReuNB706obBx
   released: 2026-07-17
   minutes: 40
-  genre: Rock
+  genre: Pop
   tracks:
     - the feeling
     - nice shoes / in your world
@@ -89,15 +90,30 @@
   spotify: https://open.spotify.com/album/1oU9h86D6qcuHNDoGvzpwV
   released: 2026-05-29
   minutes: 41
-  genre: Rock
+  genre: Post-Punk
   tracks:
     - Star
     - No Fear
     - The Weak
 
+- title: POMPEII // UTILITY
+  artist: Earl Sweatshirt & MIKE
+  rank: 7
+  artwork: https://yt3.googleusercontent.com/f3dNpQ2Z-v9ReVzgDj-Z513vtq_0fuz1bAWAjZN0_heCm6vjNZ_xd9nGwP0tNLjxwxZjRmOnwhldFl_kHw
+  bandcamp: https://mikelikesrap.bandcamp.com/album/pompeii-utility
+  apple: https://music.apple.com/us/album/pompeii-utility/1870867411
+  youtube: https://music.youtube.com/playlist?list=OLAK5uy_k7XNauIyTuLQKfL_5ssCCvXcEIgdc-6yo
+  spotify: https://open.spotify.com/album/3RoyVaZOzBSTfo6jm4dvSR
+  released: 2026-04-03
+  minutes: 64
+  genre: Rap
+  tracks:
+    - Minty
+    - Chali 2na
+
 - title: IT'S BEEN AWFUL
   artist: Isaiah Rashad
-  rank: 7
+  rank: 8
   artwork: https://yt3.googleusercontent.com/pvHqhwS2tX27vwxUZ0eS28UswlDpeXK8i3gjcuyr1D9GdDD9_g1gn3hywDvoPmMsEM91RDSOQvx0gdbVtw
   bandcamp:
   apple: https://music.apple.com/us/album/its-been-awful/1892543099
@@ -113,7 +129,7 @@
 
 - title: The Great Divide
   artist: Noah Kahan
-  rank: 8
+  rank: 9
   artwork: https://yt3.googleusercontent.com/-FBlLmA_F3jfnC--AubFrjT6BRX2Zbe1y1L-CpBXvsko-Isx7EpzkImKnBvWRNwR41DFhlF7QfXa33Tg
   bandcamp:
   apple: https://music.apple.com/us/album/the-great-divide/1872239868
@@ -121,31 +137,31 @@
   spotify: https://open.spotify.com/album/2fnkyn9EybagIoFJ7a13oz
   released: 2026-04-24
   minutes: 77
-  genre: Rock
+  genre: Folk
   tracks:
     - Doors
     - American Cars
     - The Great Divide
 
-- title: ZIRP!
-  artist: DIIV
-  rank: 9
-  artwork: https://yt3.googleusercontent.com/ZQLNlrIwswfcV13iO5RbVIqHA8GQCFN53f8JASEbPNEotrXnhcHV0vyE-NaMgBn6Cx2SUArQ88k-omd38w
-  bandcamp: https://diiv.bandcamp.com/album/zirp
-  apple: https://music.apple.com/us/album/zirp/6790597250
-  youtube: https://music.youtube.com/playlist?list=OLAK5uy_n7yU5LXRgRZ7WjFeZeEqDFpe-29RSnx-4
-  spotify: https://open.spotify.com/album/3HaXEC1Zfo0zM6OCqdpofT
-  released: 2026-10-30
-  minutes: 41
-  genre: Rock
+- title: Remains
+  artist: 東京酒吐座
+  rank: 10
+  artwork: https://yt3.googleusercontent.com/QrU4V7huFUO8wWkV45FXNdeWKbTtEhGHTURCjBBFgoy2auOzZ2_EoV80sE7TzozxJX2rTmAqgQZVl1y8
+  bandcamp: https://tokyoshoegazer.bandcamp.com/album/remains
+  apple: https://music.apple.com/us/album/remains/1892314245
+  youtube: https://music.youtube.com/playlist?list=OLAK5uy_lUWiiw84nEJhcdrBlCfnnc4JBhAdFI4ew
+  spotify: https://open.spotify.com/album/7lTUctoVU6VuJj0jvk3n7F
+  released: 2026-04-22
+  minutes: 39
+  genre: Shoegaze
   tracks:
-    - The Fountain
-    - Dare Me
-    - Trillions
+    - Pulse
+    - Missing
+    - Haze
 
 - title: Autopilot
   artist: alexsucks
-  rank: 10
+  rank: 11
   artwork: https://yt3.googleusercontent.com/qbKUzDZF-w6-BwhbfBD4ULn50cy5IkCH5NdfWk9rXDXnoUYlAvksUCqO9jUMJSBbqkaNa4z2WCf6E4a6mA
   bandcamp:
   apple: https://music.apple.com/us/album/autopilot/1863072393
@@ -159,39 +175,9 @@
     - The Headache
     - Fish Don't Fly
 
-- title: Inferno
-  artist: Boards of Canada
-  rank: 11
-  artwork: https://yt3.googleusercontent.com/uEuCHa5Up0mYheGoiWPMlXdqiz5u4_nPGyEDpS8nMPJuY07Mto1mFxd2j5vDpNcLK6FdO9pF9Cqp5zjPog
-  bandcamp: https://boardsofcanada.bandcamp.com/album/inferno
-  apple: https://music.apple.com/us/album/inferno/1890015523
-  youtube: https://music.youtube.com/playlist?list=OLAK5uy_m8iy20Fvn6QbfSu6U4WJ4HuOIf9JzyQcE
-  spotify: https://open.spotify.com/album/0mu3EvWYfNwBfISSg0q03p
-  released: 2026-05-29
-  minutes: 70
-  genre: Electronic
-  tracks:
-    - Naraka
-    - You Retreat In Time And Space
-
-- title: Snakes & Ladders
-  artist: Armand Hammer
-  rank: 12
-  artwork: https://yt3.googleusercontent.com/wDLAy6YTkIYnEXKzkAMJbxs6KKqhbkaGjTdj7eCjZ9Vl2OcgvX5aaYPhPC05miMaBFNNFTzo6xt11k7P
-  bandcamp: https://armandhammer.bandcamp.com/album/snakes-ladders
-  apple: https://music.apple.com/us/album/snakes-ladders/6826321007
-  youtube: https://music.youtube.com/playlist?list=OLAK5uy_k4WmroJ1USHICNWdgt_NQQ2FfmcdFMKaE
-  spotify: https://open.spotify.com/album/7mM5Tj5zFnL8ZSHbADTyjJ
-  released: 2026-11-11
-  minutes: 43
-  genre: Rap
-  tracks:
-    - Deadbolts
-    - Assembly Lines
-
 - title: Xavier
   artist: xaviersobased
-  rank: 13
+  rank: 12
   artwork: https://yt3.googleusercontent.com/KDhjyJ7YA6saeA2pMoXSdS4MDhBnUW4NCijasQgareoUbKZXmYvMWd-UFLqzUiutmZPtYGqKXfP0ByUUUQ
   bandcamp:
   apple: https://music.apple.com/us/album/xavier/1873440162
@@ -204,3 +190,49 @@
     - Wrk Wrk
     - Party At My Place
     - Big Ben
+
+- title: ZIRP!
+  artist: DIIV
+  rank: 13
+  artwork: https://yt3.googleusercontent.com/ZQLNlrIwswfcV13iO5RbVIqHA8GQCFN53f8JASEbPNEotrXnhcHV0vyE-NaMgBn6Cx2SUArQ88k-omd38w
+  bandcamp: https://diiv.bandcamp.com/album/zirp
+  apple: https://music.apple.com/us/album/zirp/6790597250
+  youtube: https://music.youtube.com/playlist?list=OLAK5uy_n7yU5LXRgRZ7WjFeZeEqDFpe-29RSnx-4
+  spotify: https://open.spotify.com/album/3HaXEC1Zfo0zM6OCqdpofT
+  released: 2026-10-30
+  minutes: 41
+  genre: Shoegaze
+  tracks:
+    - The Fountain
+    - Dare Me
+    - Trillions
+
+- title: Inferno
+  artist: Boards of Canada
+  rank: 14
+  artwork: https://yt3.googleusercontent.com/uEuCHa5Up0mYheGoiWPMlXdqiz5u4_nPGyEDpS8nMPJuY07Mto1mFxd2j5vDpNcLK6FdO9pF9Cqp5zjPog
+  bandcamp: https://boardsofcanada.bandcamp.com/album/inferno
+  apple: https://music.apple.com/us/album/inferno/1890015523
+  youtube: https://music.youtube.com/playlist?list=OLAK5uy_m8iy20Fvn6QbfSu6U4WJ4HuOIf9JzyQcE
+  spotify: https://open.spotify.com/album/0mu3EvWYfNwBfISSg0q03p
+  released: 2026-05-29
+  minutes: 70
+  genre: IDM
+  tracks:
+    - Naraka
+    - You Retreat In Time And Space
+
+- title: Snakes & Ladders
+  artist: Armand Hammer
+  rank: 15
+  artwork: https://yt3.googleusercontent.com/wDLAy6YTkIYnEXKzkAMJbxs6KKqhbkaGjTdj7eCjZ9Vl2OcgvX5aaYPhPC05miMaBFNNFTzo6xt11k7P
+  bandcamp: https://armandhammer.bandcamp.com/album/snakes-ladders
+  apple: https://music.apple.com/us/album/snakes-ladders/6826321007
+  youtube: https://music.youtube.com/playlist?list=OLAK5uy_k4WmroJ1USHICNWdgt_NQQ2FfmcdFMKaE
+  spotify: https://open.spotify.com/album/7mM5Tj5zFnL8ZSHbADTyjJ
+  released: 2026-11-11
+  minutes: 43
+  genre: Rap
+  tracks:
+    - Deadbolts
+    - Assembly Lines
