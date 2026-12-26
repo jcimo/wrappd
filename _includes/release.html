@@ -5,7 +5,13 @@
 {% assign apple_url = include.item.apple | strip %}
 {% assign spotify_url = include.item.spotify | strip %}
 {% assign anchor_id = include.prefix | default: "album" | append: "-" | append: include.item.rank %}
-<article class="release-card" id="{{ anchor_id }}">
+<article
+    class="release-card"
+    id="{{ anchor_id }}"
+    data-release-rank="{{ include.item.rank }}"
+    data-release-title="{{ include.item.title | escape }}"
+    data-release-artist="{{ include.item.artist | escape }}"
+>
     <div class="release-header">
         <div class="release-rank">
             <a href="#{{ anchor_id }}" class="release-rank-link" data-copy-anchor aria-label="Copy link to #{{ include.item.rank }} {{ include.item.title | escape }}" title="Copy link"># <strong>{{ include.item.rank }}</strong><i class="fa-solid fa-link rank-link-icon" aria-hidden="true"></i></a>
@@ -28,9 +34,27 @@
         {% if include.item.tracks and include.item.tracks.size > 0 %}
         <ul class="release-tracks" aria-label="Top tracks">
             {% for track in include.item.tracks limit: 3 %}
+            {% if track.name %}
+            {% assign track_name = track.name | strip %}
+            {% assign track_spotify = track.spotify | default: "" | strip %}
+            {% else %}
             {% assign track_name = track | strip %}
+            {% assign track_spotify = "" %}
+            {% endif %}
             {% if track_name != "" %}
-            <li><i class="fa-regular fa-star release-track-star" aria-hidden="true"></i><span>{{ track_name }}</span></li>
+            <li>
+                {% if track_spotify != "" %}
+                <button
+                    type="button"
+                    class="release-track-btn"
+                    data-spotify-track-url="{{ track_spotify }}"
+                    data-track-name="{{ track_name | escape }}"
+                    title="Preview {{ track_name | escape }} on Spotify"
+                ><span class="release-track-star-wrap" aria-hidden="true"><i class="fa-regular fa-star release-track-star star-outline"></i><i class="fa-solid fa-star release-track-star star-filled"></i></span><span><span class="release-track-name">{{ track_name }}</span></span></button>
+                {% else %}
+                <i class="fa-regular fa-star release-track-star" aria-hidden="true"></i><span>{{ track_name }}</span>
+                {% endif %}
+            </li>
             {% endif %}
             {% endfor %}
         </ul>

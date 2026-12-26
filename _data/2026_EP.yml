@@ -12,8 +12,10 @@
   minutes: 20
   genre: Pop
   tracks:
-    - This Song May Or May Not Be About An Alt-Right Influencer
-    - Halli Step / Raider Klan Shit
+    - name: Halli Step / Raider Klan Shit
+      spotify: https://open.spotify.com/track/4R5nafc7i9uEZmk7mzf6xR
+    - name: This Song May Or May Not Be About An Alt-Right Influencer
+      spotify: https://open.spotify.com/track/6Lzxoimi6Ii6BriETqc82g
 
 - title: Blue Fairy
   artist: Clarion
@@ -27,43 +29,14 @@
   minutes: 18
   genre: Shoegaze
   tracks:
-    - Media Mediocracy
-    - Blue Fairy
-
-- title: Quiet Miles
-  artist: Harrison
-  rank: 3
-  artwork: https://yt3.googleusercontent.com/JCQYPX0id0muDtmFNJo35XVExc3ky36P6oE4zZdy_hHoPiPzf2ysx_7eDuqZXf3tZn_xSYB3A8HAvoQ
-  bandcamp: https://prodbyharrison.bandcamp.com/album/quiet-miles
-  apple: https://music.apple.com/us/album/quiet-miles/1860096821
-  youtube: https://music.youtube.com/playlist?list=OLAK5uy_k47xG39zvRsMqO9NqSbccL6UAIB5wsUZA
-  spotify: https://open.spotify.com/album/0I2NptQ0tO8IWotNVN8qOQ
-  released: 2026-01-16
-  minutes: 17
-  genre: Nu-Jazz
-  tracks:
-    - '"You hate Jazz?"'
-    - Feels Like Yesterday
-
-- title: Put Rings On All My Fingers To Weigh Down My Hands
-  artist: Curbside Lambsear
-  rank: 4
-  artwork: https://yt3.googleusercontent.com/dF4S9N0En9vqnzC71p98aWqFRtvYvg_7y7ifY0KQXTUsn_-MRdxBfsJGD44Ntu5M0xdXfdqf3Ep1XI59
-  bandcamp: https://curbsidelambsear.bandcamp.com/album/put-rings-on-all-my-fingers-to-weigh-down-my-hands
-  apple: https://music.apple.com/us/album/put-rings-on-all-my-fingers-to-weigh-down-my-hands-ep/6788874321
-  youtube: https://music.youtube.com/playlist?list=OLAK5uy_l1R5jxvJ3oewXdtwGuhgtUlTRXsPCr3SI
-  spotify: https://open.spotify.com/album/3eTvTiRjlO02MbHqXL5oyc
-  released: 2026-09-11
-  minutes: 29
-  genre: Rock
-  tracks:
-    - No Ordinary Word
-    - Man The Door
-    - Avril
+    - name: Blue Fairy
+      spotify: https://open.spotify.com/track/0GCitKvzYtGEbOypqne6Td
+    - name: Media Mediocracy
+      spotify: https://open.spotify.com/track/52Srp3z01SBCVdt9GMvFhq
 
 - title: SHOW TRACKS
   artist: Atura
-  rank: 5
+  rank: 3
   artwork: https://yt3.googleusercontent.com/pgIZjUJ6GhuLN8-OBigDJdVyIUeoe8jZL_YPs0qcf9vTvGIMPRj0RetP9k9RoFDmySzcRBZodFFKrrsKfA
   bandcamp:
   apple: https://music.apple.com/us/album/show-tracks-ep/6839379702
@@ -73,12 +46,31 @@
   minutes: 12
   genre: House
   tracks:
-    - Just Dance
-    - KISS
+    - name: Just Dance
+      spotify: https://open.spotify.com/track/71bf5gNpcwKtYVHIm6Vnoz
+    - name: KISS
+      spotify: https://open.spotify.com/track/4GXqkjFnHqmsBZsTJHVv9w
+
+- title: Quiet Miles
+  artist: Harrison
+  rank: 4
+  artwork: https://yt3.googleusercontent.com/JCQYPX0id0muDtmFNJo35XVExc3ky36P6oE4zZdy_hHoPiPzf2ysx_7eDuqZXf3tZn_xSYB3A8HAvoQ
+  bandcamp: https://prodbyharrison.bandcamp.com/album/quiet-miles
+  apple: https://music.apple.com/us/album/quiet-miles/1860096821
+  youtube: https://music.youtube.com/playlist?list=OLAK5uy_k47xG39zvRsMqO9NqSbccL6UAIB5wsUZA
+  spotify: https://open.spotify.com/album/0I2NptQ0tO8IWotNVN8qOQ
+  released: 2026-01-16
+  minutes: 17
+  genre: Nu-Jazz
+  tracks:
+    - name: '"You hate Jazz?"'
+      spotify: https://open.spotify.com/track/0gwsjBlBIlq4RNWQIam7Hp
+    - name: Feels Like Yesterday
+      spotify: https://open.spotify.com/track/65A48rI7ZnXLjSWp31MpuE
 
 - title: Maverick "Almost Forever"
   artist: Lil Uzi Vert
-  rank: 6
+  rank: 5
   artwork: https://yt3.googleusercontent.com/LKJdeI60yEUy_epgaojo8nW3jHtxlP6DANMjJxYBEL9eyUuGcj_KsYjX61Vnj_kS1a5uzZm_aKLS36qq
   bandcamp:
   apple: https://music.apple.com/us/album/maverick-almost-forever-ep/6796859137
@@ -88,12 +80,14 @@
   minutes: 23
   genre: Rap
   tracks:
-    - "223"
-    - Yoko
+    - name: "223"
+      spotify: https://open.spotify.com/track/7Axp58dkUabcFGYXokXxwp
+    - name: Yoko
+      spotify: https://open.spotify.com/track/3BCQW29mk4HJTypRKVLEqQ
 
 - title: Whirr & Luster
   artist: Whirr & Luster
-  rank: 7
+  rank: 6
   artwork: https://yt3.googleusercontent.com/SD7t4ENogfpluxPYMecU7fpRBM9AFbYBn4VqIM2NWRSICmShBuzOUcxxj-HCxuWhahxNftQwfdToPqA
   bandcamp: https://whirrband.bandcamp.com/album/whirr-luster-split
   apple: https://music.apple.com/us/album/whirr-luster-ep/6785072518
@@ -103,12 +97,14 @@
   minutes: 19
   genre: Shoegaze
   tracks:
-    - Forever
-    - Spiral Again
+    - name: Forever
+      spotify: https://open.spotify.com/track/6ZFrw2gorULGNQcGYqgFNV
+    - name: Spiral Again
+      spotify: https://open.spotify.com/track/6ZGLpuR3PDRx2K2IgWsTzj
 
 - title: BIG MAMA
   artist: Flying Lotus
-  rank: 8
+  rank: 7
   artwork: https://yt3.googleusercontent.com/NHEnZhxwKeheN0yeR-mA1uDryUy-cn2y0eq-DA-Xa1e0JWARpjFTCI1Uh3HifFfCN1hz29P56ej7do1VsQ
   bandcamp: https://flyinglotus.bandcamp.com/album/big-mama
   apple: https://music.apple.com/us/album/big-mama/1868763221
@@ -118,12 +114,14 @@
   minutes: 26
   genre: IDM
   tracks:
-    - CAPTAIN KERNEL
-    - ANTELOPE ONIGIRI
+    - name: CAPTAIN KERNEL
+      spotify: https://open.spotify.com/track/3qgdg6mAzmI6Lx2hseDSel
+    - name: ANTELOPE ONIGIRI
+      spotify: https://open.spotify.com/track/0ojEeHjnGMrmlSJl9RGjrd
 
 - title: Single Mind Worst Thought
   artist: 파란노을
-  rank: 9
+  rank: 8
   artwork: https://yt3.googleusercontent.com/jsE2NV3E3QHRvGFqhiIe9V--4qiWDGRjBGN37AIrBkHMZUtuDWI0zMOSaTYavUYhomIpzW2Uv1RlXWVO
   bandcamp:
   apple: https://music.apple.com/us/album/single-mind-worst-thought-ep/6812646475
@@ -133,8 +131,27 @@
   minutes: 18
   genre: Shoegaze
   tracks:
-    - Remaining
-    - Firebreak
+    - name: Remaining
+      spotify: https://open.spotify.com/track/33ELi9WmNVCWwkrSNby6dz
+    - name: Firebreak
+      spotify: https://open.spotify.com/track/4s9KAYCaL2S1I7Xarv2Eiv
+
+- title: Put Rings On All My Fingers To Weigh Down My Hands
+  artist: Curbside Lambsear
+  rank: 9
+  artwork: https://yt3.googleusercontent.com/dF4S9N0En9vqnzC71p98aWqFRtvYvg_7y7ifY0KQXTUsn_-MRdxBfsJGD44Ntu5M0xdXfdqf3Ep1XI59
+  bandcamp: https://curbsidelambsear.bandcamp.com/album/put-rings-on-all-my-fingers-to-weigh-down-my-hands
+  apple: https://music.apple.com/us/album/put-rings-on-all-my-fingers-to-weigh-down-my-hands-ep/6788874321
+  youtube: https://music.youtube.com/playlist?list=OLAK5uy_l1R5jxvJ3oewXdtwGuhgtUlTRXsPCr3SI
+  spotify: https://open.spotify.com/album/3eTvTiRjlO02MbHqXL5oyc
+  released: 2026-09-11
+  minutes: 29
+  genre: Rock
+  tracks:
+    - name: No Ordinary Word
+      spotify: https://open.spotify.com/track/3WCThy2BDfxnwVGfoa1r9J
+    - name: Man The Door
+      spotify: https://open.spotify.com/track/36Gu8JEl7OmIkdtGG4zyYg
 
 - title: Summer is to Dance
   artist: DJ Mischkonsum
@@ -148,5 +165,7 @@
   minutes: 14
   genre: House
   tracks:
-    - I Want Ya Soul
-    - What I Really Need
+    - name: What I Really Need
+      spotify: https://open.spotify.com/track/5ZnspM0Vnh8Se3mvaBsft6
+    - name: I Want Ya Soul
+      spotify: https://open.spotify.com/track/5XmKsWUcqKEBUD7OUeEjep

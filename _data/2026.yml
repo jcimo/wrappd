@@ -12,9 +12,12 @@
   minutes: 37
   genre: Rap
   tracks:
-    - Birds & the Bees
-    - Dramatic Girl
-    - Circus Circus Free$tyle
+    - name: Birds & the Bees
+      spotify: https://open.spotify.com/track/7bwLHhqhRu0fVTM3aaeK9V
+    - name: Dramatic Girl
+      spotify: https://open.spotify.com/track/05gychGDaYtqT3sWQhZydb
+    - name: Circus Circus Free$tyle
+      spotify: https://open.spotify.com/track/5waTXjl4V7YBw1Bo4CsjlM
 
 - title: No Bad Memories
   artist: The Avalanches
@@ -28,9 +31,12 @@
   minutes: 52
   genre: Electronic
   tracks:
-    - Can't Get Over Losing You
-    - Far Away
-    - Blue Shadows
+    - name: Can't Get Over Losing You
+      spotify: https://open.spotify.com/track/32oEEIjEsjx4oB2bMnNYYs
+    - name: Far Away
+      spotify: https://open.spotify.com/track/2GNcqugTEhk9ovxiX99eyB
+    - name: Blue Shadows
+      spotify: https://open.spotify.com/track/6esrAi0Gy6fqgHyuaWIzne
 
 - title: Don't Be Dumb
   artist: A$AP Rocky
@@ -44,45 +50,16 @@
   minutes: 60
   genre: Rap
   tracks:
-    - PLAYA
-    - STAY HERE 4 LIFE
-    - SWAT TEAM
-
-- title: hang in there, it gets worse
-  artist: MIKE
-  rank: 4
-  artwork: https://yt3.googleusercontent.com/Yz2ndwL2dLpt3o934f2qE2ki4Fqin9QQGoWUrDdZcqPV8gaw91ZZETMoETEhoEDHSc9YvowaMKhbUDo
-  bandcamp: https://mikelikesrap.bandcamp.com/album/hang-in-there-it-gets-worse
-  apple: https://music.apple.com/us/album/hang-in-there-it-gets-worse/6836806428
-  youtube: https://music.youtube.com/playlist?list=OLAK5uy_kUDsitHeOrmVES_P19U06BUBV13Sy8GF8
-  spotify: https://open.spotify.com/album/4JIJGl7mnXQqLxf2KaZIcU
-  released: 2026-12-21
-  minutes: 53
-  genre: Rap
-  tracks:
-    - Too Much
-    - Hang in There
-    - Hard 2 Sleep
-
-- title: Oh yeah?
-  artist: Steve Lacy
-  rank: 5
-  artwork: https://yt3.googleusercontent.com/Uj5cYGSdnLCHlw6leWNwDQ6VcjgrNTAfZ-9LAceGci14yOMTwEPlSpMaxyLLCPUVerftYRSlSmuT5t5C
-  bandcamp:
-  apple: https://music.apple.com/us/album/oh-yeah/6773775032
-  youtube: https://music.youtube.com/playlist?list=OLAK5uy_kJHmp11OXNGp37RD4ag3ePET1tjQgW4ms
-  spotify: https://open.spotify.com/album/289GZwycrFReuNB706obBx
-  released: 2026-07-17
-  minutes: 40
-  genre: Pop
-  tracks:
-    - the feeling
-    - nice shoes / in your world
-    - oh yeah?
+    - name: STAY HERE 4 LIFE
+      spotify: https://open.spotify.com/track/38e4Y5iUy6zRTm3SbSFgPC
+    - name: PLAYA
+      spotify: https://open.spotify.com/track/67g2ytmlYoQwlVtaiA1fzO
+    - name: SWAT TEAM
+      spotify: https://open.spotify.com/track/0XfGWMaZxDFOm1hJHnPTHk
 
 - title: For Love of Grace & the Hereafter
   artist: Iceage
-  rank: 6
+  rank: 4
   artwork: https://yt3.googleusercontent.com/Ndkr313ARPhtaWVPDrf_KbHRnhatUK5WsER15Hz3XvfTNgjI0ALNyxFUJxh-pE4KJn1MZ2ZGZ1LZjPbN
   bandcamp: https://iceage.bandcamp.com/album/for-love-of-grace-the-hereafter
   apple: https://music.apple.com/us/album/for-love-of-grace-the-hereafter/1880484160
@@ -92,44 +69,54 @@
   minutes: 41
   genre: Post-Punk
   tracks:
-    - Star
-    - No Fear
-    - The Weak
+    - name: Star
+      spotify: https://open.spotify.com/track/4lEJapZQnt8pVnfiJ8ObT4
+    - name: No Fear
+      spotify: https://open.spotify.com/track/2LQhEn8usQ8va0aPdLRnWX
+    - name: The Weak
+      spotify: https://open.spotify.com/track/2ErcZuVweRB3clCuk2AiAl
 
-- title: POMPEII // UTILITY
-  artist: Earl Sweatshirt & MIKE
-  rank: 7
-  artwork: https://yt3.googleusercontent.com/f3dNpQ2Z-v9ReVzgDj-Z513vtq_0fuz1bAWAjZN0_heCm6vjNZ_xd9nGwP0tNLjxwxZjRmOnwhldFl_kHw
-  bandcamp: https://mikelikesrap.bandcamp.com/album/pompeii-utility
-  apple: https://music.apple.com/us/album/pompeii-utility/1870867411
-  youtube: https://music.youtube.com/playlist?list=OLAK5uy_k7XNauIyTuLQKfL_5ssCCvXcEIgdc-6yo
-  spotify: https://open.spotify.com/album/3RoyVaZOzBSTfo6jm4dvSR
-  released: 2026-04-03
-  minutes: 64
+- title: hang in there, it gets worse
+  artist: MIKE
+  rank: 5
+  artwork: https://yt3.googleusercontent.com/Yz2ndwL2dLpt3o934f2qE2ki4Fqin9QQGoWUrDdZcqPV8gaw91ZZETMoETEhoEDHSc9YvowaMKhbUDo
+  bandcamp: https://mikelikesrap.bandcamp.com/album/hang-in-there-it-gets-worse
+  apple: https://music.apple.com/us/album/hang-in-there-it-gets-worse/6836806428
+  youtube: https://music.youtube.com/playlist?list=OLAK5uy_kUDsitHeOrmVES_P19U06BUBV13Sy8GF8
+  spotify: https://open.spotify.com/album/4JIJGl7mnXQqLxf2KaZIcU
+  released: 2026-12-21
+  minutes: 53
   genre: Rap
   tracks:
-    - Minty
-    - Chali 2na
+    - name: Too Much
+      spotify: https://open.spotify.com/track/2OqYsoA9fNATG91sPtOg6i
+    - name: A Little More
+      spotify: https://open.spotify.com/track/2nSh4MiYO4m7QAEGFRfbi3
+    - name: Hard 2 Sleep
+      spotify: https://open.spotify.com/track/6m6N5LJUsQeVS8q1RuOUGr
 
-- title: IT'S BEEN AWFUL
-  artist: Isaiah Rashad
-  rank: 8
-  artwork: https://yt3.googleusercontent.com/pvHqhwS2tX27vwxUZ0eS28UswlDpeXK8i3gjcuyr1D9GdDD9_g1gn3hywDvoPmMsEM91RDSOQvx0gdbVtw
+- title: Oh yeah?
+  artist: Steve Lacy
+  rank: 6
+  artwork: https://yt3.googleusercontent.com/Uj5cYGSdnLCHlw6leWNwDQ6VcjgrNTAfZ-9LAceGci14yOMTwEPlSpMaxyLLCPUVerftYRSlSmuT5t5C
   bandcamp:
-  apple: https://music.apple.com/us/album/its-been-awful/1892543099
-  youtube: https://music.youtube.com/playlist?list=OLAK5uy_nPGyGHnhkTQNBtrxmVJIrN-j93JCjkNCw
-  spotify: https://open.spotify.com/album/2ZDgH9uDdjRFNdjEyQCZtH
-  released: 2026-05-01
-  minutes: 54
-  genre: Rap
+  apple: https://music.apple.com/us/album/oh-yeah/6773775032
+  youtube: https://music.youtube.com/playlist?list=OLAK5uy_kJHmp11OXNGp37RD4ag3ePET1tjQgW4ms
+  spotify: https://open.spotify.com/album/289GZwycrFReuNB706obBx
+  released: 2026-07-17
+  minutes: 40
+  genre: Pop
   tracks:
-    - BOY IN RED
-    - AIN'T GIVIN' UP
-    - M.O.M.
+    - name: the feeling
+      spotify: https://open.spotify.com/track/1OWBh1eVxUdA1Z6UA8r4nh
+    - name: nice shoes / in your world
+      spotify: https://open.spotify.com/track/3HiQJBnNtDkugJdUasvFl9
+    - name: is it cool?
+      spotify: https://open.spotify.com/track/0zprBQpAaNFdV82NqjyiNx
 
 - title: The Great Divide
   artist: Noah Kahan
-  rank: 9
+  rank: 7
   artwork: https://yt3.googleusercontent.com/-FBlLmA_F3jfnC--AubFrjT6BRX2Zbe1y1L-CpBXvsko-Isx7EpzkImKnBvWRNwR41DFhlF7QfXa33Tg
   bandcamp:
   apple: https://music.apple.com/us/album/the-great-divide/1872239868
@@ -139,13 +126,33 @@
   minutes: 77
   genre: Folk
   tracks:
-    - Doors
-    - American Cars
-    - The Great Divide
+    - name: Doors
+      spotify: https://open.spotify.com/track/3iU2qsthCTo5EeTE03l3Si
+    - name: American Cars
+      spotify: https://open.spotify.com/track/3WRgRy12YW4I9mjodKXWwy
+    - name: The Great Divide
+      spotify: https://open.spotify.com/track/4ck9vo0gEmjVHWUb5q2rYe
+
+- title: POMPEII // UTILITY
+  artist: Earl Sweatshirt & MIKE
+  rank: 8
+  artwork: https://yt3.googleusercontent.com/f3dNpQ2Z-v9ReVzgDj-Z513vtq_0fuz1bAWAjZN0_heCm6vjNZ_xd9nGwP0tNLjxwxZjRmOnwhldFl_kHw
+  bandcamp: https://mikelikesrap.bandcamp.com/album/pompeii-utility
+  apple: https://music.apple.com/us/album/pompeii-utility/1870867411
+  youtube: https://music.youtube.com/playlist?list=OLAK5uy_k7XNauIyTuLQKfL_5ssCCvXcEIgdc-6yo
+  spotify: https://open.spotify.com/album/3RoyVaZOzBSTfo6jm4dvSR
+  released: 2026-04-03
+  minutes: 64
+  genre: Rap
+  tracks:
+    - name: Minty
+      spotify: https://open.spotify.com/track/0HPcwgsCshwvMxBNzw08T1
+    - name: Chali 2na
+      spotify: https://open.spotify.com/track/47seTvH1YSWoivVlICiGix
 
 - title: Remains
   artist: 東京酒吐座
-  rank: 10
+  rank: 9
   artwork: https://yt3.googleusercontent.com/QrU4V7huFUO8wWkV45FXNdeWKbTtEhGHTURCjBBFgoy2auOzZ2_EoV80sE7TzozxJX2rTmAqgQZVl1y8
   bandcamp: https://tokyoshoegazer.bandcamp.com/album/remains
   apple: https://music.apple.com/us/album/remains/1892314245
@@ -155,13 +162,16 @@
   minutes: 39
   genre: Shoegaze
   tracks:
-    - Pulse
-    - Missing
-    - Haze
+    - name: Missing
+      spotify: https://open.spotify.com/track/1xZiJQuvH4AMNjUPrd6P2g
+    - name: Haze
+      spotify: https://open.spotify.com/track/34MaNzqNdmD4a6xPhllust
+    - name: Pulse
+      spotify: https://open.spotify.com/track/1jvWCYNutf9mTqGTKVwuov
 
 - title: Autopilot
   artist: alexsucks
-  rank: 11
+  rank: 10
   artwork: https://yt3.googleusercontent.com/qbKUzDZF-w6-BwhbfBD4ULn50cy5IkCH5NdfWk9rXDXnoUYlAvksUCqO9jUMJSBbqkaNa4z2WCf6E4a6mA
   bandcamp:
   apple: https://music.apple.com/us/album/autopilot/1863072393
@@ -171,29 +181,35 @@
   minutes: 25
   genre: Rock
   tracks:
-    - Autopilot
-    - The Headache
-    - Fish Don't Fly
+    - name: The Headache
+      spotify: https://open.spotify.com/track/0B1ZKkXzlZPt7jBODZjtfw
+    - name: Autopilot
+      spotify: https://open.spotify.com/track/5kcA1nEflPu153eEtNEbZB
+    - name: Fish Don't Fly
+      spotify: https://open.spotify.com/track/7rblADhnF5z6Y4CtEw3DTK
 
-- title: Xavier
-  artist: xaviersobased
-  rank: 12
-  artwork: https://yt3.googleusercontent.com/KDhjyJ7YA6saeA2pMoXSdS4MDhBnUW4NCijasQgareoUbKZXmYvMWd-UFLqzUiutmZPtYGqKXfP0ByUUUQ
+- title: IT'S BEEN AWFUL
+  artist: Isaiah Rashad
+  rank: 11
+  artwork: https://yt3.googleusercontent.com/pvHqhwS2tX27vwxUZ0eS28UswlDpeXK8i3gjcuyr1D9GdDD9_g1gn3hywDvoPmMsEM91RDSOQvx0gdbVtw
   bandcamp:
-  apple: https://music.apple.com/us/album/xavier/1873440162
-  youtube: https://music.youtube.com/playlist?list=OLAK5uy_l-hrH3RgKS_jibjcDHBgTl3-fWXKKyXfA
-  spotify: https://open.spotify.com/album/6f0DTjwsEkghJ0fgQmPTbh
-  released: 2026-01-30
-  minutes: 51
+  apple: https://music.apple.com/us/album/its-been-awful/1892543099
+  youtube: https://music.youtube.com/playlist?list=OLAK5uy_nPGyGHnhkTQNBtrxmVJIrN-j93JCjkNCw
+  spotify: https://open.spotify.com/album/2ZDgH9uDdjRFNdjEyQCZtH
+  released: 2026-05-01
+  minutes: 54
   genre: Rap
   tracks:
-    - Wrk Wrk
-    - Party At My Place
-    - Big Ben
+    - name: BOY IN RED
+      spotify: https://open.spotify.com/track/7B2ygRXyWZulEpO4G1CHZf
+    - name: AIN'T GIVIN' UP
+      spotify: https://open.spotify.com/track/6UjLiKeU9MRbusH116NOpF
+    - name: M.O.M.
+      spotify: https://open.spotify.com/track/6iIpGsEuUIuapBssJ8sFC2
 
 - title: ZIRP!
   artist: DIIV
-  rank: 13
+  rank: 12
   artwork: https://yt3.googleusercontent.com/ZQLNlrIwswfcV13iO5RbVIqHA8GQCFN53f8JASEbPNEotrXnhcHV0vyE-NaMgBn6Cx2SUArQ88k-omd38w
   bandcamp: https://diiv.bandcamp.com/album/zirp
   apple: https://music.apple.com/us/album/zirp/6790597250
@@ -203,9 +219,31 @@
   minutes: 41
   genre: Shoegaze
   tracks:
-    - The Fountain
-    - Dare Me
-    - Trillions
+    - name: The Fountain
+      spotify: https://open.spotify.com/track/05wMvY0rwqrtV2FIHJsMHH
+    - name: Dare Me
+      spotify: https://open.spotify.com/track/7hXHa6zkI2g4UEe5LEN3fE
+    - name: Trillions
+      spotify: https://open.spotify.com/track/7x6TbSeHhwHt9RMSQhg6YH
+
+- title: Xavier
+  artist: xaviersobased
+  rank: 13
+  artwork: https://yt3.googleusercontent.com/KDhjyJ7YA6saeA2pMoXSdS4MDhBnUW4NCijasQgareoUbKZXmYvMWd-UFLqzUiutmZPtYGqKXfP0ByUUUQ
+  bandcamp:
+  apple: https://music.apple.com/us/album/xavier/1873440162
+  youtube: https://music.youtube.com/playlist?list=OLAK5uy_l-hrH3RgKS_jibjcDHBgTl3-fWXKKyXfA
+  spotify: https://open.spotify.com/album/6f0DTjwsEkghJ0fgQmPTbh
+  released: 2026-01-30
+  minutes: 51
+  genre: Rap
+  tracks:
+    - name: Wrk Wrk
+      spotify: https://open.spotify.com/track/0AWInr06XMAxryASlChNJF
+    - name: Party At My Place
+      spotify: https://open.spotify.com/track/6CtUVW0IkBCejttSw9Bgdi
+    - name: Big Ben
+      spotify: https://open.spotify.com/track/2xty413HyFThL6Yekzpt2X
 
 - title: Inferno
   artist: Boards of Canada
@@ -219,8 +257,10 @@
   minutes: 70
   genre: IDM
   tracks:
-    - Naraka
-    - You Retreat In Time And Space
+    - name: Naraka
+      spotify: https://open.spotify.com/track/6IuquJdJVxdSEgsJv5YU6Z
+    - name: You Retreat In Time And Space
+      spotify: https://open.spotify.com/track/5m3Uzjuiyj8656EGM1bwhk
 
 - title: Snakes & Ladders
   artist: Armand Hammer
@@ -234,5 +274,7 @@
   minutes: 43
   genre: Rap
   tracks:
-    - Deadbolts
-    - Assembly Lines
+    - name: Assembly Lines
+      spotify: https://open.spotify.com/track/2tWFkUW0fup5EyaPW6Dx24
+    - name: Deadbolts
+      spotify: https://open.spotify.com/track/4v5m30ktKtnCkW0CHc7qeW

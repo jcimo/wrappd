@@ -43,6 +43,18 @@
             <path d="M9 14.5V3.5M4 8.5L9 3.5L14 8.5" />
         </svg>
     </button>
+
+    <aside class="spotify-dock" id="spotifyDock" aria-label="Spotify player" hidden>
+        <div class="spotify-dock-header">
+            <span class="spotify-dock-rank" id="spotifyDockRank"></span>
+            <button type="button" class="spotify-dock-close" id="spotifyDockClose" aria-label="Close player" title="Close">
+                <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+            </button>
+        </div>
+        <div class="spotify-dock-frame-wrap" id="spotifyDockFrameWrap">
+            <div id="spotifyDockEmbed"></div>
+        </div>
+    </aside>
 </body>
 
 </html>
