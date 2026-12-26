@@ -849,6 +849,7 @@ body.has-spotify-dock {
 
 @media (min-width: 720px) {
     body.has-spotify-dock .back-to-top {
+        right: calc(50% - 325px);
         bottom: calc(152px + 54px + 1rem + 0.85rem);
     }
 
@@ -870,6 +871,7 @@ body.has-spotify-dock {
 
 @media (min-width: 820px) {
     body.has-spotify-dock .back-to-top {
+        right: 1.25rem;
         bottom: 1.25rem;
     }
 }
