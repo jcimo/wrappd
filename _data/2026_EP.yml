@@ -14,63 +14,10 @@
   tracks:
     - name: Blue Fairy
       spotify: https://open.spotify.com/track/0GCitKvzYtGEbOypqne6Td
-    - name: Media Mediocracy
-      spotify: https://open.spotify.com/track/52Srp3z01SBCVdt9GMvFhq
-
-- title: SHOW TRACKS
-  artist: Atura
-  rank: 2
-  artwork: https://yt3.googleusercontent.com/pgIZjUJ6GhuLN8-OBigDJdVyIUeoe8jZL_YPs0qcf9vTvGIMPRj0RetP9k9RoFDmySzcRBZodFFKrrsKfA
-  bandcamp:
-  apple: https://music.apple.com/us/album/show-tracks-ep/6839379702
-  youtube: https://music.youtube.com/playlist?list=OLAK5uy_n8w-ysHT0sqPGo1HQ9a3bVdtdETRcoSQE
-  spotify: https://open.spotify.com/album/1uuFuMWqiL73zrY9DBhc8U
-  released: 2026-12-04
-  minutes: 12
-  genre: Electronic
-  tracks:
-    - name: Just Dance
-      spotify: https://open.spotify.com/track/71bf5gNpcwKtYVHIm6Vnoz
-    - name: KISS
-      spotify: https://open.spotify.com/track/4GXqkjFnHqmsBZsTJHVv9w
-
-- title: Quiet Miles
-  artist: Harrison
-  rank: 3
-  artwork: https://yt3.googleusercontent.com/JCQYPX0id0muDtmFNJo35XVExc3ky36P6oE4zZdy_hHoPiPzf2ysx_7eDuqZXf3tZn_xSYB3A8HAvoQ
-  bandcamp: https://prodbyharrison.bandcamp.com/album/quiet-miles
-  apple: https://music.apple.com/us/album/quiet-miles/1860096821
-  youtube: https://music.youtube.com/playlist?list=OLAK5uy_k47xG39zvRsMqO9NqSbccL6UAIB5wsUZA
-  spotify: https://open.spotify.com/album/0I2NptQ0tO8IWotNVN8qOQ
-  released: 2026-01-16
-  minutes: 17
-  genre: Electronic
-  tracks:
-    - name: '"You hate Jazz?"'
-      spotify: https://open.spotify.com/track/0gwsjBlBIlq4RNWQIam7Hp
-    - name: Feels Like Yesterday
-      spotify: https://open.spotify.com/track/65A48rI7ZnXLjSWp31MpuE
-
-- title: Single Mind Worst Thought
-  artist: 파란노을
-  rank: 4
-  artwork: https://yt3.googleusercontent.com/jsE2NV3E3QHRvGFqhiIe9V--4qiWDGRjBGN37AIrBkHMZUtuDWI0zMOSaTYavUYhomIpzW2Uv1RlXWVO
-  bandcamp:
-  apple: https://music.apple.com/us/album/single-mind-worst-thought-ep/6812646475
-  youtube: https://music.youtube.com/playlist?list=OLAK5uy_l5prXtj-SfWYAe_hDx6L4n0mrSNtLelMg
-  spotify: https://open.spotify.com/album/6KK5thxoELIqPhFfWm2681
-  released: 2026-09-20
-  minutes: 18
-  genre: Shoegaze
-  tracks:
-    - name: Remaining
-      spotify: https://open.spotify.com/track/33ELi9WmNVCWwkrSNby6dz
-    - name: Firebreak
-      spotify: https://open.spotify.com/track/4s9KAYCaL2S1I7Xarv2Eiv
 
 - title: BIG MAMA
   artist: Flying Lotus
-  rank: 5
+  rank: 2
   artwork: https://yt3.googleusercontent.com/NHEnZhxwKeheN0yeR-mA1uDryUy-cn2y0eq-DA-Xa1e0JWARpjFTCI1Uh3HifFfCN1hz29P56ej7do1VsQ
   bandcamp: https://flyinglotus.bandcamp.com/album/big-mama
   apple: https://music.apple.com/us/album/big-mama/1868763221
@@ -82,29 +29,10 @@
   tracks:
     - name: CAPTAIN KERNEL
       spotify: https://open.spotify.com/track/3qgdg6mAzmI6Lx2hseDSel
-    - name: ANTELOPE ONIGIRI
-      spotify: https://open.spotify.com/track/0ojEeHjnGMrmlSJl9RGjrd
-
-- title: Whirr & Luster
-  artist: Whirr & Luster
-  rank: 6
-  artwork: https://yt3.googleusercontent.com/SD7t4ENogfpluxPYMecU7fpRBM9AFbYBn4VqIM2NWRSICmShBuzOUcxxj-HCxuWhahxNftQwfdToPqA
-  bandcamp: https://whirrband.bandcamp.com/album/whirr-luster-split
-  apple: https://music.apple.com/us/album/whirr-luster-ep/6785072518
-  youtube: https://music.youtube.com/playlist?list=OLAK5uy_n6Dtu-UETmoC4zVoAp76WZlykRCNUuu7E
-  spotify: https://open.spotify.com/album/1Fd27g2AWWCHXuAEftHC7e
-  released: 2026-09-18
-  minutes: 19
-  genre: Shoegaze
-  tracks:
-    - name: Forever
-      spotify: https://open.spotify.com/track/6ZFrw2gorULGNQcGYqgFNV
-    - name: Spiral Again
-      spotify: https://open.spotify.com/track/6ZGLpuR3PDRx2K2IgWsTzj
 
 - title: "Q: From Where Do Our Primal Instincts Originate? A: MTV!"
   artist: Portraits Of Tracy
-  rank: 7
+  rank: 3
   artwork: https://yt3.googleusercontent.com/gsuwSDmkzpX_3YywOMLCLQSZGB0wgNnokY1sw2HI_yLB19JyozVrjgOMKy_-TW1HncQ-BV9aCCz_DgCC
   bandcamp: https://portraitsoftracy.bandcamp.com/album/q-from-where-do-our-primal-instincts-originate-a-mtv
   apple: https://music.apple.com/us/album/q-from-where-do-our-primal-instincts-originate-a-mtv-ep/6782981535
@@ -114,14 +42,27 @@
   minutes: 20
   genre: Pop
   tracks:
-    - name: Halli Step / Raider Klan Shit
-      spotify: https://open.spotify.com/track/4R5nafc7i9uEZmk7mzf6xR
     - name: This Song May Or May Not Be About An Alt-Right Influencer
       spotify: https://open.spotify.com/track/6Lzxoimi6Ii6BriETqc82g
 
+- title: SHOW TRACKS
+  artist: Atura
+  rank: 4
+  artwork: https://yt3.googleusercontent.com/pgIZjUJ6GhuLN8-OBigDJdVyIUeoe8jZL_YPs0qcf9vTvGIMPRj0RetP9k9RoFDmySzcRBZodFFKrrsKfA
+  bandcamp:
+  apple: https://music.apple.com/us/album/show-tracks-ep/6839379702
+  youtube: https://music.youtube.com/playlist?list=OLAK5uy_n8w-ysHT0sqPGo1HQ9a3bVdtdETRcoSQE
+  spotify: https://open.spotify.com/album/1uuFuMWqiL73zrY9DBhc8U
+  released: 2026-12-04
+  minutes: 12
+  genre: Electronic
+  tracks:
+    - name: Just Dance
+      spotify: https://open.spotify.com/track/71bf5gNpcwKtYVHIm6Vnoz
+
 - title: Maverick "Almost Forever"
   artist: Lil Uzi Vert
-  rank: 8
+  rank: 5
   artwork: https://yt3.googleusercontent.com/LKJdeI60yEUy_epgaojo8nW3jHtxlP6DANMjJxYBEL9eyUuGcj_KsYjX61Vnj_kS1a5uzZm_aKLS36qq
   bandcamp:
   apple: https://music.apple.com/us/album/maverick-almost-forever-ep/6796859137
@@ -133,5 +74,33 @@
   tracks:
     - name: "223"
       spotify: https://open.spotify.com/track/7Axp58dkUabcFGYXokXxwp
-    - name: Yoko
-      spotify: https://open.spotify.com/track/3BCQW29mk4HJTypRKVLEqQ
+
+- title: Single Mind Worst Thought
+  artist: 파란노을
+  rank: 6
+  artwork: https://yt3.googleusercontent.com/jsE2NV3E3QHRvGFqhiIe9V--4qiWDGRjBGN37AIrBkHMZUtuDWI0zMOSaTYavUYhomIpzW2Uv1RlXWVO
+  bandcamp:
+  apple: https://music.apple.com/us/album/single-mind-worst-thought-ep/6812646475
+  youtube: https://music.youtube.com/playlist?list=OLAK5uy_l5prXtj-SfWYAe_hDx6L4n0mrSNtLelMg
+  spotify: https://open.spotify.com/album/6KK5thxoELIqPhFfWm2681
+  released: 2026-09-20
+  minutes: 18
+  genre: Shoegaze
+  tracks:
+    - name: Remaining
+      spotify: https://open.spotify.com/track/33ELi9WmNVCWwkrSNby6dz
+
+- title: Whirr & Luster
+  artist: Whirr & Luster
+  rank: 7
+  artwork: https://yt3.googleusercontent.com/SD7t4ENogfpluxPYMecU7fpRBM9AFbYBn4VqIM2NWRSICmShBuzOUcxxj-HCxuWhahxNftQwfdToPqA
+  bandcamp: https://whirrband.bandcamp.com/album/whirr-luster-split
+  apple: https://music.apple.com/us/album/whirr-luster-ep/6785072518
+  youtube: https://music.youtube.com/playlist?list=OLAK5uy_n6Dtu-UETmoC4zVoAp76WZlykRCNUuu7E
+  spotify: https://open.spotify.com/album/1Fd27g2AWWCHXuAEftHC7e
+  released: 2026-09-18
+  minutes: 19
+  genre: Shoegaze
+  tracks:
+    - name: Forever
+      spotify: https://open.spotify.com/track/6ZFrw2gorULGNQcGYqgFNV
