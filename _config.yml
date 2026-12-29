@@ -4,3 +4,15 @@ title: 2026
 description: 2026 wrappd
 baseurl: "/wrappd"
 url: "https://jcimo.github.io"
+
+collections:
+  archive:
+    output: true
+    permalink: /archive/:name/
+
+defaults:
+  - scope:
+      path: ""
+      type: archive
+    values:
+      layout: archive

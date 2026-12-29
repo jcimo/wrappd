@@ -1,0 +1,20 @@
+---
+layout: default
+title: archive
+description: wrappd archive
+permalink: /archive/
+---
+
+<main class="wrappd-container archive-page">
+    <header class="site-title-bar">
+        <h1>archive</h1>
+        <hr>
+    </header>
+
+    <nav class="archive-links" aria-label="Archived years">
+        {% assign archived_years = site.archive | sort: "slug" | reverse %}
+        {% for item in archived_years %}
+        <a href="{{ item.url | relative_url }}" class="archive-link">/{{ item.slug }}/</a>
+        {% endfor %}
+    </nav>
+</main>

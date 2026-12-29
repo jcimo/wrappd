@@ -1,0 +1,36 @@
+{% assign year = include.year | append: "" %}
+{% assign albums = site.data[year] %}
+{% assign ep_key = year | append: "_EP" %}
+{% assign eps = site.data[ep_key] %}
+<main class="wrappd-container">
+    <header class="site-header">
+        <div class="site-title-bar">
+            <h1>{{ year }} wrappd</h1>
+            <hr>
+        </div>
+        <nav class="section-nav" aria-label="Jump to section">
+            <a href="#albums" class="section-pill">Albums <span class="pill-count">{{ albums | size }}</span></a>
+            {% if eps and eps.size > 0 %}
+            <a href="#eps" class="section-pill">EPs <span class="pill-count">{{ eps | size }}</span></a>
+            {% endif %}
+        </nav>
+    </header>
+
+    <hr>
+
+    <section id="albums" aria-label="Albums">
+        {% for album in albums %}
+        {% include release.html item=album prefix="album" %}
+        {% endfor %}
+    </section>
+
+    {% if eps and eps.size > 0 %}
+    <hr>
+
+    <section id="eps" aria-label="EPs">
+        {% for ep in eps %}
+        {% include release.html item=ep prefix="ep" %}
+        {% endfor %}
+    </section>
+    {% endif %}
+</main>

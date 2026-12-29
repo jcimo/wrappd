@@ -2,31 +2,4 @@
 layout: default
 ---
 
-<main class="wrappd-container">
-    <header class="site-header">
-        <div class="site-title-bar">
-            <h1>{{ site.description }}</h1>
-            <hr>
-        </div>
-        <nav class="section-nav" aria-label="Jump to section">
-            <a href="#albums" class="section-pill">Albums <span class="pill-count">{{ site.data["2026"] | size }}</span></a>
-            <a href="#eps" class="section-pill">EPs <span class="pill-count">{{ site.data["2026_EP"] | size }}</span></a>
-        </nav>
-    </header>
-
-    <hr>
-
-    <section id="albums" aria-label="Albums">
-        {% for album in site.data["2026"] %}
-        {% include release.html item=album prefix="album" %}
-        {% endfor %}
-    </section>
-
-    <hr>
-
-    <section id="eps" aria-label="EPs">
-        {% for ep in site.data["2026_EP"] %}
-        {% include release.html item=ep prefix="ep" %}
-        {% endfor %}
-    </section>
-</main>
+{% include wrappd.html year=site.title %}

@@ -1,221 +1,109 @@
 # albums
 
-- title: I LAY DOWN MY LIFE FOR YOU
-  artist: JPEGMAFIA
-  rank: 1
-  artwork: https://lh3.googleusercontent.com/mixAatRGb7vFLgiR8DJhsQwbb_OP3RK7pRqH39QHN5majy1Wjp6OhZkZqhbi5dRJabxFZPjwPm6w7pQS
-  bandcamp: https://jpegmafia.bandcamp.com/album/i-lay-down-my-life-for-you
-  apple: https://music.apple.com/us/album/i-lay-down-my-life-for-you/1760036431
-  youtube: https://music.youtube.com/playlist?list=OLAK5uy_lplvL1ExIXnLlsjpD8fs-jOBBn5s-tuQM
-  spotify: https://open.spotify.com/album/1ezs1QD5SYQ6LtxpC9y5I2?si=sCjdGtXmTgWbYDv7VeiIJg
-  released: 2024-08-01
-  minutes: 41
-
-- title: my anti-aircraft friend
-  artist: julie
-  rank: 2
-  artwork: https://lh3.googleusercontent.com/zYoHkiY2LQ47SDbt7m9Aoh7QGORaoNCXxJHWGVIyjMNpH6hnJ-fYdprleffZx_OiBtR62fdo1SbfeZaZrQ
-  bandcamp: https://julie.bandcamp.com/album/my-anti-aircraft-friend
-  apple: https://music.apple.com/us/album/my-anti-aircraft-friend/1754929242
-  youtube: https://music.youtube.com/playlist?list=OLAK5uy_lH6GZl4JjGt1RilYaQi6_02ikKxmK30y8
-  spotify: https://open.spotify.com/album/14SJbJMseOJ2W8HlWLwNgJ?si=tzApy_X7QcWaOuKan9Dftw
-  released: 2024-09-13
-  minutes: 39
-
-- title: Musho Mistrust
-  artist: Fake Fruit
-  rank: 3
-  artwork: https://lh3.googleusercontent.com/39uSCj11WsH1hGHlJec8Q4dZZIh1w54bG-0b_om8RwBELad5q88IsCsXLRN1GPD4SjCOH_mwvQqe-rIu
-  bandcamp: https://fakefruitmusic.bandcamp.com/album/mucho-mistrust
-  apple: https://music.apple.com/us/album/mucho-mistrust/1739681874
-  youtube: https://music.youtube.com/playlist?list=OLAK5uy_ki2TYDdS1XxZX6PgxiNZkUX0lZQjCgkdA
-  spotify: https://open.spotify.com/album/3xeBFfWmIJR0mfR1cGCfUd?si=JOz2KbVoR8qOTJG5nDVuEQ
-  released: 2024-08-23
-  minutes: 40
-
-- title: CHROMAKOPIA
-  artist: Tyler, The Creator
-  rank: 4
-  artwork: https://lh3.googleusercontent.com/E3i1vFwO2Xb1VSi3fy5D7cVqvcZbQjVXBWJVkTGt9M2H7vIQwCjFVpX0oR3MPIIltccVxbAHr8oPZZ8c
-  bandcamp:
-  apple: https://music.apple.com/us/album/chromakopia/1776500452
-  youtube: https://music.youtube.com/playlist?list=OLAK5uy_lXfobdFVDhci6mn7_TKHTrvKECta6GTIo
-  spotify: https://open.spotify.com/album/0U28P0QVB1QRxpqp5IHOlH?si=oTaMO0u2T9SYR_0vrN_zgg
-  released: 2024-10-28
-  minutes: 53
-
-- title: I Got Heaven
-  artist: Mannequin Pussy
-  rank: 5
-  artwork: https://lh3.googleusercontent.com/3cpJMXPetJgwSVV90lU8c2vn7J6os9H2M4ho3tyY5hPclxzJFYw27hXyt4Wdyf1ybeNPdqf7NkyZG5VZ
-  bandcamp: https://mannequinpussy.bandcamp.com/album/i-got-heaven-2
-  apple: https://music.apple.com/us/album/i-got-heaven/1708265210
-  youtube: https://music.youtube.com/playlist?list=OLAK5uy_l_CBHXW_W5ljvxKcTP7Doqjnx12ouAlAU
-  spotify: https://open.spotify.com/album/5ROzqM7rbMYoKbQIw4i7fp?si=AbBPJ4OuQmSHG5N4RLLyUQ
-  released: 2024-03-01
-  minutes: 30
-
-- title: Almighty So 2
-  artist: Chief Keef
-  rank: 6
-  artwork: https://lh3.googleusercontent.com/LdsSl9w0OOYoR2tqlQCulyK5tH0HhFLt8-Qzj4ZuxGiGLFF-nyalK2yrpoeJN5j4e2IlnMG7h-9Duhk
-  bandcamp:
-  apple: https://music.apple.com/us/album/almighty-so-2/1745520918
-  youtube: https://music.youtube.com/playlist?list=OLAK5uy_kz0LMdDwl468YdbDQ9NuDu5zAKm0BcfdE
-  spotify: https://open.spotify.com/album/6xw2hoSzBYynn2dGmERunp?si=EEMmhN2FSy6IKSvGSN0zLw
-  released: 2024-05-10
-  minutes: 65
-
-- title: Only God Was Above Us
-  artist: Vampire Weekend
-  rank: 7
-  artwork: https://lh3.googleusercontent.com/_pXtstNmHzIJLYlWiCdIQZeOXvbEAXEoEu11NszbAUR9bMV0sw_Rsljxpdu7T1qRyBiZLLVfR40mqeXAYA
-  bandcamp:
-  apple: https://music.apple.com/us/album/only-god-was-above-us/1728945682
-  youtube: https://music.youtube.com/playlist?list=OLAK5uy_kiC6RT3Z8kAcuQEOlb35LReQp7eVe71kE
-  spotify: https://open.spotify.com/album/1W04wu2W4OIcuiNc5AMB3y?si=TdkgUgdAQB6AhyFbmoQLHg
-  released: 2024-04-05
-  minutes: 47
-
-- title: Why Lawd?
-  artist: NxWorries
-  rank: 8
-  artwork: https://lh3.googleusercontent.com/cS-LOxnl-ZIPMGmpOXYzT_DhknAWoecW-QAImxRKNKA99M_mjG9rQfXF7IFY6caKhsZVJ40UcLR0S03c3Q
-  bandcamp: https://nxworries.bandcamp.com/album/why-lawd
-  apple: https://music.apple.com/us/album/why-lawd/1739842642
-  youtube: https://music.youtube.com/playlist?list=OLAK5uy_l0aE3rm5pttqjtCIdSPfIZoXDbywMDgcM
-  spotify: https://open.spotify.com/album/0LlzHi8Erl8zpTumqt88Qe?si=jwHzpKahS2iOdKdjklaE1w
-  released: 2024-06-14
-  minutes: 44
-
 - title: PLAY CASH COBAIN
   artist: Cash Cobain
-  rank: 9
+  rank: 1
   artwork: https://lh3.googleusercontent.com/jcnR-Lk4IfXlTHr0fEzU8rAEfRcQm2KGa6W79wmrwRDg5vz6jKjMeWOCa-rNr7i-nFTdxVlif069vlzG
   bandcamp:
   apple: https://music.apple.com/us/album/play-cash-cobain-apple-music-edition/1762513725
   youtube: https://music.youtube.com/playlist?list=OLAK5uy_lP78QERV6lUz24l_7QbofNJZeOnyUF8s0
-  spotify: https://open.spotify.com/album/1nMDe5h9FEfmCSm6nwA66s?si=Y8bSgYOfR02RTzJupkRfww
+  spotify: https://open.spotify.com/album/1nMDe5h9FEfmCSm6nwA66s
   released: 2024-08-23
   minutes: 54
-
-- title: Slime Patrol 2
-  artist: Khadija Al Hanafi
-  rank: 10
-  artwork: https://lh3.googleusercontent.com/LdSPUDNITADFYn3Cp7Nk5GcmmU5YDaIOu2pXQluf-NNVO_PHZxbuHIzPUZ_AF6WOOiR0ZPnW6Es3nycf
-  bandcamp: https://fadarecords.bandcamp.com/album/slime-patrol-2
-  apple: https://music.apple.com/us/album/slime-patrol-2/1727176385
-  youtube: https://music.youtube.com/playlist?list=OLAK5uy_mPxpIk9I3KCx3OUDVrRlOMIutsRwCKBOY
-  spotify: https://open.spotify.com/album/1i64oc4rRRTWQUI4iDSn2L?si=NJqirkULSr-lMIRv0LvU4w
-  released: 2024-01-01
-  minutes: 20
-
-- title: Memoirs In Armour
-  artist: Navy Blue
-  rank: 11
-  artwork: https://lh3.googleusercontent.com/7PWYaeIu3TpIlFNuGUxtGvrH_HvI-nsCsEPTq1NrKy9PAUm_YqPyD69gPUne8Wl4EN590shVqSs7jQz5jA
-  bandcamp:
-  apple: https://music.apple.com/us/album/memoirs-in-armour/1758801164
-  youtube: https://music.youtube.com/playlist?list=OLAK5uy_kGlc0sHPb1ku5aB7ddsnCpP6nZ1KdxaAU
-  spotify: https://open.spotify.com/album/4HgkXIyPXtXueFq7swBqXa?si=98zlv5phRYKejG-Kn7MGYg
-  released: 2024-08-02
-  minutes: 25
-
-- title: FIRST LP!
-  artist: AUTOBAHNS
-  rank: 12
-  artwork: https://lh3.googleusercontent.com/wD5XVBA44x9tdXsncAzwknA5jkpDZHWvT9Gv5GzjbbjbPQqxxGT28OHTYBfxzd0r9oelM4D9ixz3yTgR
-  bandcamp: https://autobahns.bandcamp.com/album/first-lp
-  apple: https://music.apple.com/us/album/first-lp/1745429413
-  youtube: https://music.youtube.com/playlist?list=OLAK5uy_lQh1JFM6m73rrHSC9BIp8d-sXEZeozwyw
-  spotify: https://open.spotify.com/album/5qR6TGpRZgiWERmMh47P1x?si=b6To0KW8R8-xoQKRyhZiZg
-  released: 2024-06-20
-  minutes: 26
+  genre: Rap
 
 - title: GEMINI!
   artist: LUCKI
-  rank: 13
+  rank: 2
   artwork: https://i1.sndcdn.com/artworks-4cdd723d-ad63-44fc-9d99-6903b7651f01-0-t500x500.jpg
   bandcamp:
   apple: https://music.apple.com/us/album/gemini/1751004953
   youtube: https://music.youtube.com/playlist?list=OLAK5uy_nypfmuK1WUohbUMfoEQse-rXA-HWgIRkY
-  spotify: https://open.spotify.com/album/1oocvwkq7m9gmJma0SceUi?si=5KJXuiA4RfqCJ1KO9Rn9UQ
+  spotify: https://open.spotify.com/album/1oocvwkq7m9gmJma0SceUi
   released: 2024-06-14
   minutes: 50
+  genre: Rap
+
+- title: Why Lawd?
+  artist: NxWorries
+  rank: 3
+  artwork: https://lh3.googleusercontent.com/cS-LOxnl-ZIPMGmpOXYzT_DhknAWoecW-QAImxRKNKA99M_mjG9rQfXF7IFY6caKhsZVJ40UcLR0S03c3Q
+  bandcamp: https://nxworries.bandcamp.com/album/why-lawd
+  apple: https://music.apple.com/us/album/why-lawd/1739842642
+  youtube: https://music.youtube.com/playlist?list=OLAK5uy_l0aE3rm5pttqjtCIdSPfIZoXDbywMDgcM
+  spotify: https://open.spotify.com/album/0LlzHi8Erl8zpTumqt88Qe
+  released: 2024-06-14
+  minutes: 44
+  genre: R&B
+
+- title: Slime Patrol 2
+  artist: Khadija Al Hanafi
+  rank: 4
+  artwork: https://lh3.googleusercontent.com/LdSPUDNITADFYn3Cp7Nk5GcmmU5YDaIOu2pXQluf-NNVO_PHZxbuHIzPUZ_AF6WOOiR0ZPnW6Es3nycf
+  bandcamp: https://fadarecords.bandcamp.com/album/slime-patrol-2
+  apple: https://music.apple.com/us/album/slime-patrol-2/1727176385
+  youtube: https://music.youtube.com/playlist?list=OLAK5uy_mPxpIk9I3KCx3OUDVrRlOMIutsRwCKBOY
+  spotify: https://open.spotify.com/album/1i64oc4rRRTWQUI4iDSn2L
+  released: 2024-01-01
+  minutes: 20
+  genre: Electronic
+
+- title: Only God Was Above Us
+  artist: Vampire Weekend
+  rank: 5
+  artwork: https://lh3.googleusercontent.com/_pXtstNmHzIJLYlWiCdIQZeOXvbEAXEoEu11NszbAUR9bMV0sw_Rsljxpdu7T1qRyBiZLLVfR40mqeXAYA
+  bandcamp:
+  apple: https://music.apple.com/us/album/only-god-was-above-us/1728945682
+  youtube: https://music.youtube.com/playlist?list=OLAK5uy_kiC6RT3Z8kAcuQEOlb35LReQp7eVe71kE
+  spotify: https://open.spotify.com/album/1W04wu2W4OIcuiNc5AMB3y
+  released: 2024-04-05
+  minutes: 47
+  genre: Rock
 
 - title: Sd-2
   artist: Loukeman
-  rank: 14
+  rank: 6
   artwork: https://lh3.googleusercontent.com/QO0_runBkneYr1XY2CJTnsuaxHUxXo8hUnJrK0USnbmV8RHmk6FYmH7EKu2v5ELlAfG60COwbTFqvv4KCA
   bandcamp: https://loukeman.bandcamp.com/album/sd-2
   apple: https://music.apple.com/us/album/sd-2/1718530245
   youtube: https://music.youtube.com/playlist?list=OLAK5uy_mitRQViSEvp1ud55oHIOLLnT46FDCUuBM
-  spotify: https://open.spotify.com/album/0UCKDXpYHTZoZpwzrm1KRp?si=hxAqXnb7TxCUV1rWmMUaQA
+  spotify: https://open.spotify.com/album/0UCKDXpYHTZoZpwzrm1KRp
   released: 2024-01-11
   minutes: 33
+  genre: Electronic
 
-- title: Pinball
-  artist: MIKE & Tony Seltzer
-  rank: 15
-  artwork: https://lh3.googleusercontent.com/yNAffmXswjZvpqwUfiyhsUMHKdC0CDHAg-ptGqqoYyKtH3M9F7wnHpDTId2tZ2-NQRR2ihn9d44GuMrZ
-  bandcamp: https://mikelikesrap.bandcamp.com/album/pinball
-  apple: https://music.apple.com/us/album/pinball/1730026834
-  youtube: https://music.youtube.com/playlist?list=OLAK5uy_lDHLtwyPd7RFJgY9-GLyHt4Do2UmXetz0
-  spotify: https://open.spotify.com/album/5gHqM8u3IclJ1ZV6q309OW?si=eKh0xQ9uTYq1b1o9BtIpfw
-  released: 2024-03-06
-  minutes: 21
-
-- title: BRAT
-  artist: Charli XCX
-  rank: 16
-  artwork: https://lh3.googleusercontent.com/bDNGxbnamUPRis0mlSj4YJ-Av199LrpuomRVfRDJAutwF-N5b-4GozBqVvrY8Lj6rRhtQKca87Ly-V0T
-  bandcamp:
-  apple: https://music.apple.com/us/album/brat/1739079974
-  youtube: https://music.youtube.com/playlist?list=OLAK5uy_kmzoSOa_tCizE-r4sweNz91d9qBv1UCVY
-  spotify: https://open.spotify.com/album/2lIZef4lzdvZkiiCzvPKj7?si=EC4etYg_T8ixS_qjAC1EyQ
-  released: 2024-06-07
+- title: I LAY DOWN MY LIFE FOR YOU
+  artist: JPEGMAFIA
+  rank: 7
+  artwork: https://lh3.googleusercontent.com/mixAatRGb7vFLgiR8DJhsQwbb_OP3RK7pRqH39QHN5majy1Wjp6OhZkZqhbi5dRJabxFZPjwPm6w7pQS
+  bandcamp: https://jpegmafia.bandcamp.com/album/i-lay-down-my-life-for-you
+  apple: https://music.apple.com/us/album/i-lay-down-my-life-for-you/1760036431
+  youtube: https://music.youtube.com/playlist?list=OLAK5uy_lplvL1ExIXnLlsjpD8fs-jOBBn5s-tuQM
+  spotify: https://open.spotify.com/album/1ezs1QD5SYQ6LtxpC9y5I2
+  released: 2024-08-01
   minutes: 41
+  genre: Rap
 
-- title: Bando Stone and The New World
-  artist: Childish Gambino
-  rank: 17
-  artwork: https://lh3.googleusercontent.com/n717eTJqWQo_jMIOJqG4qq_nf9-FPQsIs5BdidWswHn3nsUwUZnf13CO2fb1Opb1ac2u-zDQ-JUSVEKD
-  bandcamp:
-  apple: https://music.apple.com/us/album/bando-stone-and-the-new-world/1757678472
-  youtube: https://music.youtube.com/playlist?list=OLAK5uy_l-q3kdFY9wiIsqNl5c7C-KRW2MMrdl93Y
-  spotify: https://open.spotify.com/album/4yUqNSK6jMi7Y6eWl03U5r?si=zjeBNvy3S7SkWFNea127-w
-  released: 2024-00-00
-  minutes: 60
+- title: Mucho Mistrust
+  artist: Fake Fruit
+  rank: 8
+  artwork: https://lh3.googleusercontent.com/39uSCj11WsH1hGHlJec8Q4dZZIh1w54bG-0b_om8RwBELad5q88IsCsXLRN1GPD4SjCOH_mwvQqe-rIu
+  bandcamp: https://fakefruitmusic.bandcamp.com/album/mucho-mistrust
+  apple: https://music.apple.com/us/album/mucho-mistrust/1739681874
+  youtube: https://music.youtube.com/playlist?list=OLAK5uy_ki2TYDdS1XxZX6PgxiNZkUX0lZQjCgkdA
+  spotify: https://open.spotify.com/album/3xeBFfWmIJR0mfR1cGCfUd
+  released: 2024-08-23
+  minutes: 40
+  genre: Post-Punk
 
-- title: Frog In Boiling Water
-  artist: DIIV
-  rank: 18
-  artwork: https://lh3.googleusercontent.com/Fppcsh47tp8tgvi2TAGNMepDTscakmgvUe8O6e1YH3ueFNu2LLwoO7iIHwo-DsjG11w9bqRA4fGQ4fTl8w
-  bandcamp: https://diiv.bandcamp.com/album/frog-in-boiling-water
-  apple: https://music.apple.com/us/album/frog-in-boiling-water/1727618046
-  youtube: https://music.youtube.com/playlist?list=OLAK5uy_lpj7HcE7U7Ric_NaPEWrsjs2D_XxGpD6o
-  spotify: https://open.spotify.com/album/7xLRw5DsWnAMmNBp8I67UD?si=rJvumS25QReBmw-I1z9deA
-  released: 2024-05-24
-  minutes: 43
-
-- title: In Waves
-  artist: Jamie XX
-  rank: 19
-  artwork: https://lh3.googleusercontent.com/5d_I0pv3JPSgo3bPuu1Xn4MDybC4-oJqkZIMMFguxz0yOalsWfzPoHpn3zUNfbmwr-q3krvvcICaVpDV
-  bandcamp: https://jamiexx.bandcamp.com/album/in-waves
-  apple: https://music.apple.com/us/album/in-waves/1746750796
-  youtube: https://music.youtube.com/playlist?list=OLAK5uy_ktTkHxpCf-Ic338L7nyEMW2DcIoC8dlTY
-  spotify: https://open.spotify.com/album/57MSBg5pBQZH5bfLVDmeuP?si=VDJ1a85zQDuvq9vOShkyqA
-  released: 2024-09-20
-  minutes: 45
-
-- title: Mid Spiral
-  artist: BADBADNOTGOOD
-  rank: 20
-  artwork: https://lh3.googleusercontent.com/Lq1gB_f4XfakjUn-DamLmXgIB5jIAUzitD0-3p6XbgqYCqCA3umm_5HfX1UKRq16c5bKTR3mINvTsAZsKw
-  bandcamp: https://badbadnotgoodofficial.bandcamp.com/album/mid-spiral
-  apple: https://music.apple.com/us/album/mid-spiral/1755430264
-  youtube: https://music.youtube.com/playlist?list=OLAK5uy_kuz2dSMx6eYTjmTIqROz_2280mS7FZ4Ds
-  spotify: https://open.spotify.com/album/6WNZ6fUOzpuKKDdPR8E1vO?si=LrFLuwSRT-SI48wPPfCFSQ
-  released: 2024-05-15
-  minutes: 79
+- title: my anti-aircraft friend
+  artist: julie
+  rank: 9
+  artwork: https://lh3.googleusercontent.com/zYoHkiY2LQ47SDbt7m9Aoh7QGORaoNCXxJHWGVIyjMNpH6hnJ-fYdprleffZx_OiBtR62fdo1SbfeZaZrQ
+  bandcamp: https://julie.bandcamp.com/album/my-anti-aircraft-friend
+  apple: https://music.apple.com/us/album/my-anti-aircraft-friend/1754929242
+  youtube: https://music.youtube.com/playlist?list=OLAK5uy_lH6GZl4JjGt1RilYaQi6_02ikKxmK30y8
+  spotify: https://open.spotify.com/album/14SJbJMseOJ2W8HlWLwNgJ
+  released: 2024-09-13
+  minutes: 39
+  genre: Shoegaze
