@@ -19,47 +19,9 @@
     - name: Circus Circus Free$tyle
       spotify: https://open.spotify.com/track/5waTXjl4V7YBw1Bo4CsjlM
 
-- title: No Bad Memories
-  artist: The Avalanches
-  rank: 2
-  artwork: https://yt3.googleusercontent.com/KBm_gcgHdNeykXE8arxZMPYyZuTyYHf5XzMpYoUnlWpqCodIHA4sJKSM3PBUPnQfJD-DuJQjJ8m17cpB
-  bandcamp:
-  apple: https://music.apple.com/us/album/no-bad-memories/6794202148
-  youtube: https://music.youtube.com/playlist?list=OLAK5uy_lchMTVGNw5JPgjdwzMFfF10jsaIcjF9Qg
-  spotify: https://open.spotify.com/album/3De7Ues320SIjGCaz5b6fX
-  released: 2026-10-16
-  minutes: 52
-  genre: Electronic
-  tracks:
-    - name: Can't Get Over Losing You
-      spotify: https://open.spotify.com/track/32oEEIjEsjx4oB2bMnNYYs
-    - name: Far Away
-      spotify: https://open.spotify.com/track/2GNcqugTEhk9ovxiX99eyB
-    - name: Blue Shadows
-      spotify: https://open.spotify.com/track/6esrAi0Gy6fqgHyuaWIzne
-
-- title: Don't Be Dumb
-  artist: A$AP Rocky
-  rank: 3
-  artwork: https://yt3.googleusercontent.com/r4fz9FL8PXS4NThkEaUJys49rId_yBunCWebT_NulDMulzlbJLNBROItxDL983BZJPJ_itWZy8geyZX4
-  bandcamp:
-  apple: https://music.apple.com/us/album/dont-be-dumb/1862934946
-  youtube: https://music.youtube.com/playlist?list=OLAK5uy_limf33XU3oFS5QHZu7gEKTTwhsbqGLmrQ
-  spotify: https://open.spotify.com/album/0atfWEzoZMgo9zCwFd5nEN
-  released: 2026-01-16
-  minutes: 60
-  genre: Rap
-  tracks:
-    - name: STAY HERE 4 LIFE
-      spotify: https://open.spotify.com/track/38e4Y5iUy6zRTm3SbSFgPC
-    - name: PLAYA
-      spotify: https://open.spotify.com/track/67g2ytmlYoQwlVtaiA1fzO
-    - name: SWAT TEAM
-      spotify: https://open.spotify.com/track/0XfGWMaZxDFOm1hJHnPTHk
-
 - title: For Love of Grace & the Hereafter
   artist: Iceage
-  rank: 4
+  rank: 2
   artwork: https://yt3.googleusercontent.com/Ndkr313ARPhtaWVPDrf_KbHRnhatUK5WsER15Hz3XvfTNgjI0ALNyxFUJxh-pE4KJn1MZ2ZGZ1LZjPbN
   bandcamp: https://iceage.bandcamp.com/album/for-love-of-grace-the-hereafter
   apple: https://music.apple.com/us/album/for-love-of-grace-the-hereafter/1880484160
@@ -76,9 +38,28 @@
     - name: The Weak
       spotify: https://open.spotify.com/track/2ErcZuVweRB3clCuk2AiAl
 
+- title: No Bad Memories
+  artist: The Avalanches
+  rank: 3
+  artwork: https://yt3.googleusercontent.com/KBm_gcgHdNeykXE8arxZMPYyZuTyYHf5XzMpYoUnlWpqCodIHA4sJKSM3PBUPnQfJD-DuJQjJ8m17cpB
+  bandcamp:
+  apple: https://music.apple.com/us/album/no-bad-memories/6794202148
+  youtube: https://music.youtube.com/playlist?list=OLAK5uy_lchMTVGNw5JPgjdwzMFfF10jsaIcjF9Qg
+  spotify: https://open.spotify.com/album/3De7Ues320SIjGCaz5b6fX
+  released: 2026-10-16
+  minutes: 52
+  genre: Electronic
+  tracks:
+    - name: Can't Get Over Losing You
+      spotify: https://open.spotify.com/track/32oEEIjEsjx4oB2bMnNYYs
+    - name: Far Away
+      spotify: https://open.spotify.com/track/2GNcqugTEhk9ovxiX99eyB
+    - name: Blue Shadows
+      spotify: https://open.spotify.com/track/6esrAi0Gy6fqgHyuaWIzne
+
 - title: hang in there, it gets worse
   artist: MIKE
-  rank: 5
+  rank: 4
   artwork: https://yt3.googleusercontent.com/Yz2ndwL2dLpt3o934f2qE2ki4Fqin9QQGoWUrDdZcqPV8gaw91ZZETMoETEhoEDHSc9YvowaMKhbUDo
   bandcamp: https://mikelikesrap.bandcamp.com/album/hang-in-there-it-gets-worse
   apple: https://music.apple.com/us/album/hang-in-there-it-gets-worse/6836806428
@@ -94,6 +75,25 @@
       spotify: https://open.spotify.com/track/2nSh4MiYO4m7QAEGFRfbi3
     - name: Hard 2 Sleep
       spotify: https://open.spotify.com/track/6m6N5LJUsQeVS8q1RuOUGr
+
+- title: Remains
+  artist: 東京酒吐座
+  rank: 5
+  artwork: https://yt3.googleusercontent.com/QrU4V7huFUO8wWkV45FXNdeWKbTtEhGHTURCjBBFgoy2auOzZ2_EoV80sE7TzozxJX2rTmAqgQZVl1y8
+  bandcamp: https://tokyoshoegazer.bandcamp.com/album/remains
+  apple: https://music.apple.com/us/album/remains/1892314245
+  youtube: https://music.youtube.com/playlist?list=OLAK5uy_lUWiiw84nEJhcdrBlCfnnc4JBhAdFI4ew
+  spotify: https://open.spotify.com/album/7lTUctoVU6VuJj0jvk3n7F
+  released: 2026-04-22
+  minutes: 39
+  genre: Shoegaze
+  tracks:
+    - name: Missing
+      spotify: https://open.spotify.com/track/1xZiJQuvH4AMNjUPrd6P2g
+    - name: Haze
+      spotify: https://open.spotify.com/track/34MaNzqNdmD4a6xPhllust
+    - name: Pulse
+      spotify: https://open.spotify.com/track/1jvWCYNutf9mTqGTKVwuov
 
 - title: Oh yeah?
   artist: Steve Lacy
@@ -114,28 +114,47 @@
     - name: is it cool?
       spotify: https://open.spotify.com/track/0zprBQpAaNFdV82NqjyiNx
 
-- title: The Great Divide
-  artist: Noah Kahan
+- title: ZIRP!
+  artist: DIIV
   rank: 7
-  artwork: https://yt3.googleusercontent.com/-FBlLmA_F3jfnC--AubFrjT6BRX2Zbe1y1L-CpBXvsko-Isx7EpzkImKnBvWRNwR41DFhlF7QfXa33Tg
-  bandcamp:
-  apple: https://music.apple.com/us/album/the-great-divide/1872239868
-  youtube: https://music.youtube.com/playlist?list=OLAK5uy_l8XDEeITi54DY4z5KdGQjgWMHwM16m_8U
-  spotify: https://open.spotify.com/album/2fnkyn9EybagIoFJ7a13oz
-  released: 2026-04-24
-  minutes: 77
-  genre: Folk
+  artwork: https://yt3.googleusercontent.com/ZQLNlrIwswfcV13iO5RbVIqHA8GQCFN53f8JASEbPNEotrXnhcHV0vyE-NaMgBn6Cx2SUArQ88k-omd38w
+  bandcamp: https://diiv.bandcamp.com/album/zirp
+  apple: https://music.apple.com/us/album/zirp/6790597250
+  youtube: https://music.youtube.com/playlist?list=OLAK5uy_n7yU5LXRgRZ7WjFeZeEqDFpe-29RSnx-4
+  spotify: https://open.spotify.com/album/3HaXEC1Zfo0zM6OCqdpofT
+  released: 2026-10-30
+  minutes: 41
+  genre: Shoegaze
   tracks:
-    - name: Doors
-      spotify: https://open.spotify.com/track/3iU2qsthCTo5EeTE03l3Si
-    - name: American Cars
-      spotify: https://open.spotify.com/track/3WRgRy12YW4I9mjodKXWwy
-    - name: The Great Divide
-      spotify: https://open.spotify.com/track/4ck9vo0gEmjVHWUb5q2rYe
+    - name: The Fountain
+      spotify: https://open.spotify.com/track/05wMvY0rwqrtV2FIHJsMHH
+    - name: Dare Me
+      spotify: https://open.spotify.com/track/7hXHa6zkI2g4UEe5LEN3fE
+    - name: Trillions
+      spotify: https://open.spotify.com/track/7x6TbSeHhwHt9RMSQhg6YH
+
+- title: Don't Be Dumb
+  artist: A$AP Rocky
+  rank: 8
+  artwork: https://yt3.googleusercontent.com/r4fz9FL8PXS4NThkEaUJys49rId_yBunCWebT_NulDMulzlbJLNBROItxDL983BZJPJ_itWZy8geyZX4
+  bandcamp:
+  apple: https://music.apple.com/us/album/dont-be-dumb/1862934946
+  youtube: https://music.youtube.com/playlist?list=OLAK5uy_limf33XU3oFS5QHZu7gEKTTwhsbqGLmrQ
+  spotify: https://open.spotify.com/album/0atfWEzoZMgo9zCwFd5nEN
+  released: 2026-01-16
+  minutes: 60
+  genre: Rap
+  tracks:
+    - name: STAY HERE 4 LIFE
+      spotify: https://open.spotify.com/track/38e4Y5iUy6zRTm3SbSFgPC
+    - name: PLAYA
+      spotify: https://open.spotify.com/track/67g2ytmlYoQwlVtaiA1fzO
+    - name: SWAT TEAM
+      spotify: https://open.spotify.com/track/0XfGWMaZxDFOm1hJHnPTHk
 
 - title: POMPEII // UTILITY
   artist: Earl Sweatshirt & MIKE
-  rank: 8
+  rank: 9
   artwork: https://yt3.googleusercontent.com/f3dNpQ2Z-v9ReVzgDj-Z513vtq_0fuz1bAWAjZN0_heCm6vjNZ_xd9nGwP0tNLjxwxZjRmOnwhldFl_kHw
   bandcamp: https://mikelikesrap.bandcamp.com/album/pompeii-utility
   apple: https://music.apple.com/us/album/pompeii-utility/1870867411
@@ -149,25 +168,6 @@
       spotify: https://open.spotify.com/track/0HPcwgsCshwvMxBNzw08T1
     - name: Chali 2na
       spotify: https://open.spotify.com/track/47seTvH1YSWoivVlICiGix
-
-- title: Remains
-  artist: 東京酒吐座
-  rank: 9
-  artwork: https://yt3.googleusercontent.com/QrU4V7huFUO8wWkV45FXNdeWKbTtEhGHTURCjBBFgoy2auOzZ2_EoV80sE7TzozxJX2rTmAqgQZVl1y8
-  bandcamp: https://tokyoshoegazer.bandcamp.com/album/remains
-  apple: https://music.apple.com/us/album/remains/1892314245
-  youtube: https://music.youtube.com/playlist?list=OLAK5uy_lUWiiw84nEJhcdrBlCfnnc4JBhAdFI4ew
-  spotify: https://open.spotify.com/album/7lTUctoVU6VuJj0jvk3n7F
-  released: 2026-04-22
-  minutes: 39
-  genre: Shoegaze
-  tracks:
-    - name: Missing
-      spotify: https://open.spotify.com/track/1xZiJQuvH4AMNjUPrd6P2g
-    - name: Haze
-      spotify: https://open.spotify.com/track/34MaNzqNdmD4a6xPhllust
-    - name: Pulse
-      spotify: https://open.spotify.com/track/1jvWCYNutf9mTqGTKVwuov
 
 - title: Autopilot
   artist: alexsucks
@@ -188,9 +188,28 @@
     - name: Fish Don't Fly
       spotify: https://open.spotify.com/track/7rblADhnF5z6Y4CtEw3DTK
 
+- title: The Great Divide
+  artist: Noah Kahan
+  rank: 11
+  artwork: https://yt3.googleusercontent.com/-FBlLmA_F3jfnC--AubFrjT6BRX2Zbe1y1L-CpBXvsko-Isx7EpzkImKnBvWRNwR41DFhlF7QfXa33Tg
+  bandcamp:
+  apple: https://music.apple.com/us/album/the-great-divide/1872239868
+  youtube: https://music.youtube.com/playlist?list=OLAK5uy_l8XDEeITi54DY4z5KdGQjgWMHwM16m_8U
+  spotify: https://open.spotify.com/album/2fnkyn9EybagIoFJ7a13oz
+  released: 2026-04-24
+  minutes: 77
+  genre: Folk
+  tracks:
+    - name: Doors
+      spotify: https://open.spotify.com/track/3iU2qsthCTo5EeTE03l3Si
+    - name: American Cars
+      spotify: https://open.spotify.com/track/3WRgRy12YW4I9mjodKXWwy
+    - name: The Great Divide
+      spotify: https://open.spotify.com/track/4ck9vo0gEmjVHWUb5q2rYe
+
 - title: IT'S BEEN AWFUL
   artist: Isaiah Rashad
-  rank: 11
+  rank: 12
   artwork: https://yt3.googleusercontent.com/pvHqhwS2tX27vwxUZ0eS28UswlDpeXK8i3gjcuyr1D9GdDD9_g1gn3hywDvoPmMsEM91RDSOQvx0gdbVtw
   bandcamp:
   apple: https://music.apple.com/us/album/its-been-awful/1892543099
@@ -206,25 +225,6 @@
       spotify: https://open.spotify.com/track/6UjLiKeU9MRbusH116NOpF
     - name: M.O.M.
       spotify: https://open.spotify.com/track/6iIpGsEuUIuapBssJ8sFC2
-
-- title: ZIRP!
-  artist: DIIV
-  rank: 12
-  artwork: https://yt3.googleusercontent.com/ZQLNlrIwswfcV13iO5RbVIqHA8GQCFN53f8JASEbPNEotrXnhcHV0vyE-NaMgBn6Cx2SUArQ88k-omd38w
-  bandcamp: https://diiv.bandcamp.com/album/zirp
-  apple: https://music.apple.com/us/album/zirp/6790597250
-  youtube: https://music.youtube.com/playlist?list=OLAK5uy_n7yU5LXRgRZ7WjFeZeEqDFpe-29RSnx-4
-  spotify: https://open.spotify.com/album/3HaXEC1Zfo0zM6OCqdpofT
-  released: 2026-10-30
-  minutes: 41
-  genre: Shoegaze
-  tracks:
-    - name: The Fountain
-      spotify: https://open.spotify.com/track/05wMvY0rwqrtV2FIHJsMHH
-    - name: Dare Me
-      spotify: https://open.spotify.com/track/7hXHa6zkI2g4UEe5LEN3fE
-    - name: Trillions
-      spotify: https://open.spotify.com/track/7x6TbSeHhwHt9RMSQhg6YH
 
 - title: Xavier
   artist: xaviersobased
@@ -244,37 +244,3 @@
       spotify: https://open.spotify.com/track/6CtUVW0IkBCejttSw9Bgdi
     - name: Big Ben
       spotify: https://open.spotify.com/track/2xty413HyFThL6Yekzpt2X
-
-- title: Inferno
-  artist: Boards of Canada
-  rank: 14
-  artwork: https://yt3.googleusercontent.com/uEuCHa5Up0mYheGoiWPMlXdqiz5u4_nPGyEDpS8nMPJuY07Mto1mFxd2j5vDpNcLK6FdO9pF9Cqp5zjPog
-  bandcamp: https://boardsofcanada.bandcamp.com/album/inferno
-  apple: https://music.apple.com/us/album/inferno/1890015523
-  youtube: https://music.youtube.com/playlist?list=OLAK5uy_m8iy20Fvn6QbfSu6U4WJ4HuOIf9JzyQcE
-  spotify: https://open.spotify.com/album/0mu3EvWYfNwBfISSg0q03p
-  released: 2026-05-29
-  minutes: 70
-  genre: IDM
-  tracks:
-    - name: Naraka
-      spotify: https://open.spotify.com/track/6IuquJdJVxdSEgsJv5YU6Z
-    - name: You Retreat In Time And Space
-      spotify: https://open.spotify.com/track/5m3Uzjuiyj8656EGM1bwhk
-
-- title: Snakes & Ladders
-  artist: Armand Hammer
-  rank: 15
-  artwork: https://yt3.googleusercontent.com/wDLAy6YTkIYnEXKzkAMJbxs6KKqhbkaGjTdj7eCjZ9Vl2OcgvX5aaYPhPC05miMaBFNNFTzo6xt11k7P
-  bandcamp: https://armandhammer.bandcamp.com/album/snakes-ladders
-  apple: https://music.apple.com/us/album/snakes-ladders/6826321007
-  youtube: https://music.youtube.com/playlist?list=OLAK5uy_k4WmroJ1USHICNWdgt_NQQ2FfmcdFMKaE
-  spotify: https://open.spotify.com/album/7mM5Tj5zFnL8ZSHbADTyjJ
-  released: 2026-11-11
-  minutes: 43
-  genre: Rap
-  tracks:
-    - name: Assembly Lines
-      spotify: https://open.spotify.com/track/2tWFkUW0fup5EyaPW6Dx24
-    - name: Deadbolts
-      spotify: https://open.spotify.com/track/4v5m30ktKtnCkW0CHc7qeW
